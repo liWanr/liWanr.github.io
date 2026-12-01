@@ -13,34 +13,6 @@ created: 2026-02-07T13:14:33
 }
 </style>
 
-### 专属链接
-
--   [**Microsoft**](https://account.microsoft.com/)
-    /
-    [**Outlook**](https://outlook.live.com/mail)
-    /
-    [**Google**](https://myaccount.google.com/)
-    /
-    [**Gmail**](https://mail.google.com/mail)
-    /
-    [**Apple**](https://www.apple.com/)
-    /
-    [**iCloud**](https://www.icloud.com.cn/)
-
--   [**Chat GPT**](https://chat.openai.com/chat)
-    /
-    [**Grok**](https://grok.com/)
-    /
-    [**Gemini**](https://gemini.google.com/app)
-    /
-    [**Claude**](https://claude.ai/)
-    /
-    [**Perplexity**](https://www.perplexity.ai/)
-
--   [**Z-Library**](https://zh.z-library.sk/)
-
----
-
 ### 网络专属
 
 -   [**赔钱机场**](https://dash.pqjc.site/#/register?code=Hw7cqluV){ title="每月最低1.5元100GB"}
@@ -63,22 +35,6 @@ created: 2026-02-07T13:14:33
 
 ---
 
-### 网站设计
-
--   [**Figma**](https://www.figma.com/)
-    /
-    [**Icons8**](https://icons8.com/)
-    /
-    [阿里图库](https://www.iconfont.cn/)
- 
--   [Uiverse](https://uiverse.io/elements)
-    /
-    [Anime.js](https://animejs.com/documentation/events/onscroll/scrollobserver-settings/target)
-    /
-    [Awwwards](https://www.awwwards.com/websites/sites_of_the_day/)
-
----
-
 ### 娱乐至上
 
 -   [**厂长资源**](https://www.czzy.site/){ title="电影电视剧动漫" }
@@ -93,23 +49,47 @@ created: 2026-02-07T13:14:33
     /
     [Bilibili](https://www.bilibili.com/)
 
--   [**S.H.I.T**](https://shitjournal.org/)
+-   [**Z-Library**](https://zh.z-library.sk/)
+    /
+    [**S.H.I.T**](https://shitjournal.org/)
 
 ---
 
-### 生产工具
+### 生产设计
 
 -   [**果核剥壳**](https://www.ghxi.com/)
     /
-    [Mac 软件资源网站](https://macwk.cn/)
+    [Mac 资源](https://macwk.cn/)
     /
-    [**WebUtility**](https://webutility.io/){ title="在线多功能工具箱" }
-
--   [**电子印章**](http://web.aa6666.com/)
+    [WebUtility](https://webutility.io/){ title="在线多功能工具箱" }
+    /
+    [屏幕检测](https://screentest.cc/zh-cn/)
+    /
+    [**电子印章**](http://web.aa6666.com/)
     /
     [Spotify 下载器](https://spotimate.io/#)
     /
     [Hero SMS](https://hero-sms.com/services){ title="虚拟手机号接收短信平台" }
+
+-   [**Figma**](https://www.figma.com/)
+    /
+    [**Icons8**](https://icons8.com/)
+    /
+    [阿里图库](https://www.iconfont.cn/)
+    /
+    [Uiverse](https://uiverse.io/elements)
+    /
+    [Anime.js](https://animejs.com/documentation/events/onscroll/scrollobserver-settings/target)
+    /
+    [Awwwards](https://www.awwwards.com/websites/sites_of_the_day/)
+
+-   [Windows](https://www.xitongku.com)
+    /
+    [**Ubuntu**](https://releases.ubuntu.com/)
+    /
+    [Debian](http://cdimage.debian.org/cdimage/archive/)
+    /
+    [CentOS](https://vault.centos.org/)
 
 ---
 
@@ -118,6 +98,8 @@ created: 2026-02-07T13:14:33
 -   [**BYRUTOR**](https://byrutgame.org/){ title="毛子的游戏资源网站"}
     /
     [麻将理牌](https://tenhou.net/2/)
+    /
+    [SP赛事](https://app-fqndwrekit4x.miaoda.online/)
 
 -   [**风灵月影**](https://flingtrainer.com/)
     /
@@ -132,15 +114,3 @@ created: 2026-02-07T13:14:33
     [MC 皮肤站](https://littleskin.cn/)
     /
     [MC 区块查询工具](https://www.chunkbase.com/)
-
----
-
-### 镜像系统
-
--   [Windows](https://www.xitongku.com)
-    /
-    [**Ubuntu**](https://releases.ubuntu.com/)
-    /
-    [Debian](http://cdimage.debian.org/cdimage/archive/)
-    /
-    [CentOS](https://vault.centos.org/)
