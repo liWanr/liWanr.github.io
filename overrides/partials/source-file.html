@@ -94,7 +94,7 @@
 {% endif %}
 
 {% if updated or created or git_info or committers %}
-  <style>.md-source-file { margin: 0px !important; }</style>
+  <style>h1{ margin-bottom: 0px !important; } .md-source-file { margin: 10px 0px 0px 0px !important; }</style>
 
   <aside class="md-source-file">
     {% if updated %}
@@ -111,5 +111,5 @@
     {% endif %}
   </aside>
 
-  <hr style="height: 0rem; background-color: var(--md-default-fg-color--lightest); margin: 5px 0px;">
+  <hr style="height: 0rem; background-color: var(--md-default-fg-color--lightest); margin: 5px 0px 35px 0px;">
 {% endif %}
