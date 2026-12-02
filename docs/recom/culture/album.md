@@ -1,12 +1,10 @@
 ---
 icon: lucide/clef-treble
 title: 听 · 音乐
-created: 2026-05-08T09:59:34
+subtitle: 听 · 乐曲中的回响
 comments: false
 hide: [toc]
 ---
-
-<h1>听 · 乐曲中的回响</h1>
 
 <link rel="stylesheet" href="/assets/stylesheets/explore.css">
 <script src="/assets/javascripts/explore.js" defer></script>

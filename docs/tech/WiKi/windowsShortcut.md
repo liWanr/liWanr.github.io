@@ -2,7 +2,6 @@
 icon: lucide/group
 title: Windows 快捷键
 tags: [Wiki]
-date: 2026-02-18
 ---
 
 ## 删除 Win+V 快捷键

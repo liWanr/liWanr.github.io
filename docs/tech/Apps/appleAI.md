@@ -1,13 +1,9 @@
 ---
 icon: local/apple-ai
 title: Mac 强开 Apple AI
+subtitle: 在 MacOS 上强制开启 Apple Intelligence
 tags: [Apps]
-date: 2026-03-26
 ---
-
-<h1>
-在 MacOS 上强制开启 Apple Intelligence
-</h1>
 
 ## 基础要求
 

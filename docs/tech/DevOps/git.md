@@ -2,9 +2,6 @@
 icon: lucide/git-graph
 title: Git 使用小全
 tags: [DevOps]
-date:
-    created: 2025-03-02T10:50:10
-    updated: 2025-04-09
 ---
 
 ## 安装 Git

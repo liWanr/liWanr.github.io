@@ -2,7 +2,6 @@
 icon: simple/openvpn
 title: 使用 OpenVPN Client
 tags: [VPN]
-date: 2025-01-20
 ---
 
 ## :simple-linux: Linux

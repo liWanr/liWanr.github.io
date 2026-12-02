@@ -1,12 +1,10 @@
 ---
 icon: lucide/library
 title: 读 · 书籍
-created: 2026-05-08T09:59:34
+subtitle: 读 · 文字里的世界
 hide: [toc]
 comments: false
 ---
-
-<h1>读 · 文字里的世界</h1>
 
 <link rel="stylesheet" href="/assets/stylesheets/library.css">
 <script src="/assets/javascripts/library.js" defer></script>

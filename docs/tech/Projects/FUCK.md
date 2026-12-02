@@ -1,6 +1,5 @@
 ---
 title: 槽 F.U.C.K.
-created: 2026-06-06T07:05:50
 ---
 
 ///html | small

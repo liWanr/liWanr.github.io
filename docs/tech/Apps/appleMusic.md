@@ -1,13 +1,10 @@
 ---
 icon: simple/applemusic
 title: Apple Music
+subtitle: 更改 Apple Music 播放列表所有者
 tags: [Apps]
-date: 2026-03-25
 ---
 
-<h1>
-更改 Apple Music 播放列表所有者
-</h1>
 
 只要你是一个善于更换名字的人🥺，你就会发现 Apple Music **国区的**播放列表的所有者名字会并不会跟随你的账单或者 iCloud 用户名更换，并且还没有地方可以修改😅？？？**但是外区的就可以修改**，这就非常狗血了，连这个也要阉割吗🫪？？？
 

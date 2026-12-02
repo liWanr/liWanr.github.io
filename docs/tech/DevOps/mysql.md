@@ -2,7 +2,6 @@
 icon: simple/dolphin
 title: MySQL 使用小全
 tags: [DevOps]
-date: 2026-03-25
 ---
 
 ## 安装最新版

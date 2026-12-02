@@ -2,7 +2,6 @@
 icon: simple/markdown
 title: 激活 Typora
 tags: [Apps]
-date: 2026-03-21
 ---
 
 > [!warning] 仅适用于 `#!text 1.0.3` 版本的 Typora

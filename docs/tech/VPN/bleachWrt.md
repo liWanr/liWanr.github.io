@@ -1,12 +1,10 @@
 ---
 icon: lucide/satellite
 title: 异地组网
+subtitle: 使用 OpenWrt 配置 IPv6 + DDNS + OpenVPN<br>实现远程访问及异地组网
 tags: [VPN]
 authors: [Jiao]
-date: 2025-02-22T08:30:44
 ---
-
-<h1>使用 OpenWrt 配置 IPv6 + DDNS + OpenVPN<br>实现远程访问及异地组网</h1>
 
 ///html | small
 :octicons-light-bulb-16:
