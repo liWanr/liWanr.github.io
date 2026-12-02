@@ -12,8 +12,6 @@
 
 {{ page.content }}
 
-{% include "partials/tags.html" %}
-
 {% if not page.is_homepage and page.url and page.url != "/" and page.url != "index.html" %}
 <div class="divider">
   <a href="/about/LICENSE/">许可授权</a>
@@ -25,5 +23,6 @@
 </div>
 {% endif %}
 
+{% include "partials/tags.html" %}
 {% include "partials/feedback.html" %}  
 {% include "partials/comments.html" %}
