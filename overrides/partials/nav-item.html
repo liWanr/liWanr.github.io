@@ -164,4 +164,42 @@
       </a>
     </li>
   {% endif %}
+
+<script>
+(function() {
+    // 防止模板多次渲染导致重复绑定事件
+    if (window._navAccordionInitialized) return;
+    window._navAccordionInitialized = true;
+
+    document.addEventListener('change', function(e) {
+        var target = e.target;
+        
+        // 确保触发的是导航栏的折叠开关 (checkbox)
+        if (target && target.classList.contains('md-nav__toggle') && target.type === 'checkbox') {
+            
+            // 如果这个菜单是被展开了
+            if (target.checked) {
+                
+                // 向上寻找最近的 ul 列表容器
+                var parentUl = target.closest('ul.md-nav__list');
+                
+                if (parentUl) {
+                    // 遍历这个父级 ul 下的所有直接子 li
+                    Array.from(parentUl.children).forEach(function(li) {
+                        if (li.tagName === 'LI') {
+                            // 在这个 li 下找到直接子级的 checkbox
+                            var siblingCheckbox = li.querySelector(':scope > input.md-nav__toggle');
+                            
+                            // 如果找到了兄弟节点的 checkbox，并且不是当前点的这个，就把它关掉
+                            if (siblingCheckbox && siblingCheckbox !== target) {
+                                siblingCheckbox.checked = false;
+                            }
+                        }
+                    });
+                }
+            }
+        }
+    });
+})();
+</script>
 {% endmacro %}
