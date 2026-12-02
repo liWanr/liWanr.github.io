@@ -20,7 +20,7 @@ SITE_EXCLUDE_SLUGS = {'', 'about', 'blog', 'essays'}
 RSS_IGNORE_SLUGS = {
     'blog/archive', 'blog/category', 'blog/page',
     'essays/archive', 'essays/category', 'essays/page',
-    'about/privacy-policy', 'about/LICENSE',
+    'about/privacyPolicy', 'about/LICENSE',
 }
 
 class _ConfigLoader(yaml.SafeLoader):
