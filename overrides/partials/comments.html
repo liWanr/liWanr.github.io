@@ -1,130 +1,54 @@
+
 {% if page.meta.comments %}
-<script>
-(function() {
-    // 1. 自定义布局样式
-    var giscusCustomCSS = `
-        /* 隐藏 "n 个表情" 的文本 */
-        .gsc-reactions-count { display: none !important; }
-        
-        /* 将表情区域绝对定位到右上角 */
-        .gsc-reactions {
-            position: absolute;
-            top: 0;
-            right: 0;
-            z-index: 10;
-            padding-top: 0.3rem;
-        }
+        <script src="https://giscus.app/client.js"
+            data-repo="liWanr/liWanr.github.io"
+            data-repo-id="R_kgDORB5gJQ"
+            data-category="General"
+            data-category-id="DIC_kwDORB5gJc4C5AjD"
+            data-mapping="pathname"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="1"
+            data-input-position="top"
+            data-theme="preferred_color_scheme"
+            data-lang="zh-CN"
+            data-loading="lazy"
+            crossorigin="anonymous"
+            async>
+    </script>
 
-        /* 👇 核心：如果存在排序按钮（.gsc-right-header），就把表情向左推 👇 */
-        .gsc-main:has(.gsc-right-header) .gsc-reactions {
-            right: 130px; /* 避让“最早/最新”按钮的宽度 */
-        }
-        
-        /* 调整表情内部的 flex 布局 */
-        .gsc-reactions > div {
-            margin-top: 0 !important;
-            justify-content: flex-end !important;
-            display: flex;
-            align-items: center;
-        }
-
-        /* 已有表情在左侧 */
-        .gsc-direct-reaction-buttons {
-            order: 1 !important;
-        }
-
-        /* 添加表情的按钮在右侧 */
-        .gsc-reactions-menu {
-            order: 2 !important;
-            margin-left: 0.4rem; 
-        }
-        
-        /* 调整弹窗的位置，向左下展开，防止被裁剪 */
-        .gsc-reactions-popover {
-            left: auto !important;
-            right: 0 !important;
-            bottom: auto !important;
-            top: 100% !important; 
-            margin-top: 0.5rem;
-            z-index: 100; 
-            max-height: 200px;
-            overflow-y: auto;
-        }
-
-        /* 父级容器设置为相对定位基准 */
-        .gsc-main { position: relative; }
-
-        /* 左侧评论文字不需要额外的 padding 了，因为表情已经动态避让 */
-        .gsc-header { padding-right: 0; }
-        .gsc-left-header { flex-wrap: wrap; gap: 0.5rem; }
-    `;
-
-    // 2. 组合官方主题样式，并转换为 Data URI
-    function getGiscusThemeUrl(theme) {
-        var css = '@import url("https://giscus.app/themes/' + theme + '.css");\n' + giscusCustomCSS;
-        return "data:text/css;charset=utf-8," + encodeURIComponent(css);
-    }
-
-    // 3. 获取 Zensical 当前的主题
-    var initialTheme = "light";
-    try {
-        var palette = __md_get("__palette");
-        if (palette && typeof palette.color === "object" && palette.color.scheme === "slate") {
-            initialTheme = "transparent_dark";
-        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
-            initialTheme = "transparent_dark";
-        }
-    } catch (e) {}
-
-    // 4. 动态注入 Giscus
-    var giscusScript = document.createElement("script");
-    giscusScript.src = "https://giscus.app/client.js";
-    giscusScript.setAttribute("data-repo", "liWanr/liWanr.github.io");
-    giscusScript.setAttribute("data-repo-id", "R_kgDORB5gJQ");
-    giscusScript.setAttribute("data-category", "General");
-    giscusScript.setAttribute("data-category-id", "DIC_kwDORB5gJc4C5AjD");
-    giscusScript.setAttribute("data-mapping", "pathname");
-    giscusScript.setAttribute("data-strict", "0");
-    giscusScript.setAttribute("data-reactions-enabled", "1");
-    giscusScript.setAttribute("data-emit-metadata", "1");
-    giscusScript.setAttribute("data-input-position", "top");
-    giscusScript.setAttribute("data-theme", getGiscusThemeUrl(initialTheme));
-    giscusScript.setAttribute("data-lang", "zh-CN");
-    giscusScript.setAttribute("data-loading", "eager"); // 已改为 eager
-    giscusScript.setAttribute("crossorigin", "anonymous");
-    giscusScript.async = true;
-
-    document.currentScript.insertAdjacentElement('afterend', giscusScript);
-
-    // 5. 监听主题切换
-    document.addEventListener("DOMContentLoaded", function() {
-        var ref = document.querySelector("[data-md-component=palette]");
-        if (ref) {
-            ref.addEventListener("change", function() {
-                var palette = __md_get("__palette");
-                if (palette && typeof palette.color === "object") {
-                    var theme = palette.color.scheme === "slate" ? "transparent_dark" : "light";
-                    var frame = document.querySelector(".giscus-frame");
-                    if (frame) {
-                        frame.contentWindow.postMessage(
-                            { giscus: { setConfig: { theme: getGiscusThemeUrl(theme) } } },
-                            "https://giscus.app"
-                        );
-                    }
-                }
-            });
-        }
-    });
-
-    // 6. 移除 iframe 的 title
-    new MutationObserver((_, obs) => {
-        var frame = document.querySelector(".giscus-frame");
-        if (frame) {
-            frame.removeAttribute("title");
+    <script>
+        new MutationObserver((_, obs) => {
+            document.querySelector(".giscus-frame").removeAttribute("title");
             obs.disconnect();
-        }
-    }).observe(document.body, { childList: true, subtree: true });
+        }).observe(document.body, { childList: true, subtree: true });
+        
+        var giscus = document.querySelector("script[src*=giscus]")
 
-})();
-</script>
+        var palette = __md_get("__palette")
+        if (palette && typeof palette.color === "object") {
+        var theme = palette.color.scheme === "slate"
+            ? "transparent_dark"
+            : "light"
+
+        giscus.setAttribute("data-theme", theme) 
+        }
+
+        document.addEventListener("DOMContentLoaded", function() {
+            var ref = document.querySelector("[data-md-component=palette]")
+            ref.addEventListener("change", function() {
+                var palette = __md_get("__palette")
+                if (palette && typeof palette.color === "object") {
+                var theme = palette.color.scheme === "slate"
+                    ? "transparent_dark"
+                    : "light"
+
+                var frame = document.querySelector(".giscus-frame")
+                frame.contentWindow.postMessage(
+                    { giscus: { setConfig: { theme } } },
+                    "https://giscus.app"
+                )}
+            })
+        })
+    </script>
 {% endif %}

@@ -183,17 +183,6 @@ extra:
   analytics:
     provider: google
     property: G-JJZ9XN4L96
-    feedback:
-      title: 此页面有帮助吗？
-      ratings:
-        - icon: material/emoticon-happy-outline
-          data: 1
-          note: >-
-            感谢您的反馈！
-        - icon: material/emoticon-sad-outline
-          data: 0
-          note: >-
-            感谢您的反馈！欢迎<a href="..." target="_blank" rel="noopener">反馈BUG</a>帮我改进此页。
   # ----  本地部署的底部链接  ----
   social:
     - icon: lucide/folder
