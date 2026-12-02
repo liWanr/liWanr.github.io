@@ -5,7 +5,7 @@ click==8.5.1
 deepmerge==4.0.0
 idna==3.20
 Jinja2==3.1.6
-Markdown==3.11.3
+Markdown==3.11.4
 markdown-it-py==3.0.0
 markdownify==1.2.3
 MarkupSafe==3.0.4
@@ -14,8 +14,8 @@ mdformat_tables==1.0.0
 mdurl==0.1.2
 pathspec==1.1.1
 Pygments==2.21.0
-pymdown-extensions==13.0
-PyYAML==6.0.3
+pymdown-extensions==13.1.2
+PyYAML==6.0.4
 requests==2.34.2
 six==1.17.0
 soupsieve==3.0.4
@@ -23,5 +23,5 @@ tomli==2.5.0
 typing_extensions==4.16.0
 urllib3==2.8.0
 wcwidth==0.9.4
-zensical==0.1.1
-zensical-ui==0.0.42
+zensical==0.1.4
+zensical-ui==0.0.44
