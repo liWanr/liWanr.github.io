@@ -38,7 +38,7 @@ title: 屌爆了的网站
 
 -   [**厂长资源**](https://www.czzy.site/){ title="电影电视剧动漫" }
     /
-    [**雪落影视**](https://v.xl.in.ua){ title="电影电视剧动漫" }
+    [**6V电影网**](https://www.6v520.com/)
 
 -   [**Discord**](https://discord.com/channels/@me)
     /
