@@ -3,6 +3,7 @@
 :root {
   --md-table-head-height: 48px;
   --md-text-font: "MiSans";
+  --md-code-font: "JBMono";
   --features: 'tnum' on, 'ss08' on;
 }
 
@@ -92,6 +93,14 @@
   font-family: "ShangTu";
   src: url("/assets/fonts/ShangTu-Bold.woff2") format("woff2");
   font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JBMono";
+  src: url("/assets/fonts/JBMono.woff2") format("woff2");
+  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
