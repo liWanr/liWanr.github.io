@@ -2,7 +2,16 @@
 site_name: liWanr
 site_author: liWanr
 site_url: https://liWanr.com/
-site_description: "Every nobody is somebody."
+site_description: >
+  liWanr 的中文个人网站，主张 “Every nobody is somebody.”。
+  站点用 Markdown 写作、Zensical 生成，部署于 Vercel 与 GitHub Pages。
+  TECH 记踩坑与可复现步骤；
+  ESSAYS 是 2026 年起的随笔，分类为思考、读书、想法、一些话，语气克制，常常把结论留给读者；
+  RECOM 是书签、友链、工具，以及影视、书籍、专辑和三国史料；
+  ABOUT 写建站动机、五年迁徙、机器与隐私。
+  评论用 Giscus，有 RSS 和邮件订阅，页面可在浏览器内用 OpenCC 简繁切换。
+  源代码 MIT；除非另有说明，原创文章与图片为 CC BY-NC-SA 4.0。
+  联系 itsWanr@iCloud.com。
 
 # 仓库
 repo_url: https://github.com/liWanr/liWanr.github.io
@@ -174,6 +183,13 @@ plugins:
       loop: true                              # 图片循环  
       skip_classes:
         - movie-links
+  - llmstxt:
+      full_output: llms-full.txt        
+      sections:
+        "关于": [about.md, about/*.md]
+        "随笔": ["essays/posts/*.md"]
+        "技术": [tech/*]
+        "推荐": [recom/*]
 
 # 附加配置
 extra:
