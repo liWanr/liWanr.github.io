@@ -231,6 +231,7 @@ nav:
       - tech/VPN/immortalWrt.md
       - tech/VPN/wireGuard.md
       - tech/VPN/openvpnClient.md
+      - tech/VPN/homeproxyDirectDomains.md
     - Nginx:
       - tech/Nginx/buildNginx.md
       - tech/Nginx/nginxConfig.md
