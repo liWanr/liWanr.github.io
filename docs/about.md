@@ -45,10 +45,9 @@ hide: [navigation, path]
 
 -   :lucide-type-outline: **字体样式**
 
-    - 常规文字采用 [MiSans](https://hyperos.mi.com/font)
+    - 常规文字采用 [小米字体](https://hyperos.mi.com/font)
     - 等宽文字采用 [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
-    - [ESSAYS](http://localhost:8000/essays/)正文采用
-    [Noto Serif SC](https://fonts.google.com/noto/specimen/Noto+Serif+SC?preview.layout=grid&query=Noto+Serif+SC&preview.script=Hans)。
+    - ESSAYS 正文采用 [上图东观体](https://www.library.sh.cn/special/dongguanti/)。
 ///
 
 ## :lucide-history: 历程轨迹
