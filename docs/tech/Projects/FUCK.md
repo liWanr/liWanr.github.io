@@ -18,7 +18,7 @@ Forge Useful Comprehensive Kits / 打造实用且全面的套件
 
 ## 槽 F.U.C.K.
 
-全称 **Forge Useful Comprehensive Kits**，意为“打造实用且全面的套件”。放我自己日常会用到的小工具，按需往里加，不限题材，够用就行。
+全称 **Forge Useful Comprehensive Kits**，意为「打造实用且全面的套件」。放我自己日常会用到的小工具，按需往里加，不限题材，够用就行。
 
 核心原则只有一条：**纯前端，不上传任何数据**。
 

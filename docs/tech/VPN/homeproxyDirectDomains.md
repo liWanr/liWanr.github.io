@@ -49,7 +49,7 @@ prod-live-musicapple.v.aaplimg.com
 
 ## One More Thing
 
-“直连域名”这个输入框**只接受纯主机名，一行一个**。不要加 `DOMAIN,`、`DOMAIN-SUFFIX,` 之类的 YAML 前缀，也不要贴 JSON 进去。表单验证只认“有效主机名”，格式不对会直接报错。
+「直连域名」这个输入框**只接受纯主机名，一行一个**。不要加 `DOMAIN,`、`DOMAIN-SUFFIX,` 之类的 YAML 前缀，也不要贴 JSON 进去。表单验证只认「有效主机名」，格式不对会直接报错。
 
 但匹配语义仍然是 sing-box 那一套：**在这个框里直接写 `apple.com`，等效于后缀匹配，`music.apple.com`、`www.apple.com` 以及所有子域名都会被覆盖**。sing-box 从 1.9.0 起，不带前导点的 `domain_suffix` 值按 `(domain|.+\.domain)` 匹配，所以不需要额外加 `.` 或 `*.`。
 
