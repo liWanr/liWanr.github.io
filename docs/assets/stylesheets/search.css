@@ -126,4 +126,57 @@
     content: "⏻";
     padding-right: .4em;
   }
+
+  /* ===== 键盘搜索组件样式 (提取自 JS) ===== */
+  
+  /* 加载中/无结果的提示 */
+  .mdx-search-results .key-loading,
+  .mdx-search-results .key-no-result {
+    padding: 10px;
+    color: var(--md-default-fg-color--light);
+    text-align: center;
+  }
+
+  /* 列表行的容器 */
+  .mdx-search-results .key-item {
+    display: flex;
+    align-items: center;
+    padding: 8px 20px;
+    border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  }
+
+  /* 左侧按键名称 */
+  .mdx-search-results .key-item-left {
+    min-width: 100px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    padding-right: 10px;
+  }
+
+  /* 修复内敛问题，保证 kbd 像个完整的按键块 */
+  .mdx-search-results .key-item-left kbd {
+    display: inline-block;
+    white-space: nowrap;
+  }
+
+  /* 右侧操作结果容器 */
+  .mdx-search-results .key-item-right {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    flex: 1;
+  }
+
+  /* 复制目标样式 */
+  .mdx-search-results .mdx-copy-target {
+    cursor: pointer;
+    margin-left: 25px;
+    transition: 0.2s;
+  }
+
+  .mdx-search-results .mdx-copy-target:hover {
+    color: var(--md-accent-fg-color) !important;
+    background: var(--md-accent-fg-color--transparent) !important;
+  }
 }

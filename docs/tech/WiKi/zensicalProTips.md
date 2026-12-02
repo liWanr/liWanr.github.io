@@ -14,13 +14,8 @@ tags: [Wiki]
 
 ## 键盘按键格式
 
-<div class="mdx-search" data-mdx-component="keysearch">
-    <input
-        class="md-input md-input--stretch mdx-search__input"
-        placeholder="搜索按键的对应格式"
-        data-mdx-component="keysearch-query"
-    />
-</div>
+<div class="mdx-search" data-mdx-component="keysearch"><input class="md-input md-input--stretch mdx-search__input" placeholder="搜索按键的对应格式" data-mdx-component="keysearch-query" /></div>
+
 
 ///html | small
 :octicons-light-bulb-16:
