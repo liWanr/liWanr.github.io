@@ -15,7 +15,7 @@
 - Vercel 的构建命令
   
   ```Bash
-  zensical build --clean && python custom_fixes.py
+  git fetch --unshallow https://github.com/liWanr/liWanr.github.io.git "HEAD:refs/remotes/origin/main" && git rev-parse --is-shallow-repository && zensical build -c && python custom_fixes.py
   ```
 
 ### Netlify（弃用）
