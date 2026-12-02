@@ -313,3 +313,5 @@ a.mdx-announcement__message {
     background: #2a2a2a;
   }
 }
+
+.md-content__inner .grid.cards ul ul { list-style-type: disc; }
