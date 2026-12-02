@@ -231,4 +231,4 @@ def search_json(path="site/search.json"):
 
 if __name__ == '__main__':
     search_json()
-    generate_rss()
+    # generate_rss()
