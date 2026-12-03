@@ -76,8 +76,12 @@ jsDelivr 是一项第三方服务，有其自身的隐私政策，建议您查�
 
 ## 政策变更
 
-本站可能会不定时更新隐私政策，如果有任何变更将在本页面发布或修改政策并更新**最后更新**时间。修订后的政策自发布之日起生效，建议您定期查看本页面以了解最新内容。
+本站可能会不定时更新隐私政策，如果有任何变更将在本页面发布或修改政策并更新<strong id="last-updated">最后更新</strong>时间。修订后的政策自发布之日起生效，建议您定期查看本页面以了解最新内容。
 
 ## 与我联系
 
 如果您对本站隐私政策有任何疑问或希望行使您的权利，请随时联系 [itsWanr@iCloud.com](mailto:itsWanr@iCloud.com)，我会在15天内回复所有咨询。
+
+<script>
+document.addEventListener("DOMContentLoaded", () => { document.getElementById("last-updated").title = document.querySelector(".git-revision-date-localized-plugin").title; });
+</script>
