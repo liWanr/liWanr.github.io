@@ -5,8 +5,8 @@ title: 屌爆了的工具
 
 <style>
 hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-color); }
-.md-content__inner a { color: var(--md-default-fg-color) !important; }
-.md-content__inner a:hover{ color: var(--md-accent-fg-color) !important; }
+.md-content__inner a:not(.md-source-file a) { color: var(--md-default-fg-color) !important; }
+.md-content__inner a:hover:not(.md-source-file a) { color: var(--md-accent-fg-color) !important; }
 .md-content__inner .grid.cards > ul > li { position: relative; }
 .md-content__inner .grid.cards > ul > li a[href="https://opensource.org/"] { position: absolute; top: 0.6rem; right: 0.8rem; margin: 0; line-height: 1; }
 </style>

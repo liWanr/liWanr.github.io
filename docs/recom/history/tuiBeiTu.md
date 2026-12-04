@@ -1,7 +1,6 @@
 ---
 title: 推背图
 tags: [历史]
-authors: [袁天罡, 李淳风, 金圣叹]
 comments: false
 ---
 

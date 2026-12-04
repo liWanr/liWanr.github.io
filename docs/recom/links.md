@@ -5,35 +5,13 @@ title: 屌爆了的博客
 
 <style>
 .md-typeset .grid.cards > ul > li,
-.md-typeset .grid.cards > .card {
-    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-}
-
+.md-typeset .grid.cards > .card { transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
 .md-typeset .grid.cards > ul > li:hover,
-.md-typeset .grid.cards > .card:hover {
-    transform: translateY(-3px);
-    border-color: var(--md-accent-fg-color);
-}
-
-.md-content__inner a {
-    color: var(--md-default-fg-color) !important;
-}
-
-.md-content__inner a:hover{
-    color: var(--md-accent-fg-color) !important;
-}
-
-/* 整卡可点击：只对带 .clickable 的 grid cards 生效 */
-.md-typeset .grid.cards.clickable > ul > li {
-  position: relative;   /* 作为伪元素的定位参照 */
-  cursor: pointer;
-}
-
-.md-typeset .grid.cards.clickable > ul > li a::after {
-  content: "";
-  position: absolute;
-  inset: 0;             /* 撑满整个卡片 */
-}
+.md-typeset .grid.cards > .card:hover { transform: translateY(-3px); border-color: var(--md-accent-fg-color); }
+.md-content__inner a:not(.md-source-file a) { color: var(--md-default-fg-color) !important; }
+.md-content__inner a:hover:not(.md-source-file a) { color: var(--md-accent-fg-color) !important; }
+.md-typeset .grid.cards.clickable > ul > li { position: relative; cursor: pointer; }
+.md-typeset .grid.cards.clickable > ul > li a::after { content: ""; position: absolute; inset: 0; }
 </style>
 
 ## 视奸

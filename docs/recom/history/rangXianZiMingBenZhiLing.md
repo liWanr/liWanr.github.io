@@ -1,7 +1,6 @@
 ---
 title: 让县自明本志令
 tags: [历史]
-authors: [曹操]
 comments: false
 ---
 

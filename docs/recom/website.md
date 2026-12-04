@@ -4,12 +4,8 @@ title: 屌爆了的网站
 ---
 
 <style>
-.md-content__inner a {
-    color: var(--md-default-fg-color) !important;
-}
-.md-content__inner a:hover{
-    color: var(--md-accent-fg-color) !important;
-}
+.md-content__inner a:not(.md-source-file a) { color: var(--md-default-fg-color) !important; }
+.md-content__inner a:hover:not(.md-source-file a) { color: var(--md-accent-fg-color) !important; }
 </style>
 
 ### 网络专属
