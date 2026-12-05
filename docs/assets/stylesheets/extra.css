@@ -1,5 +1,4 @@
 /* ---------- 1. 全局变量与字体/全局重置 ---------- */
-
 :root {
   --md-table-head-height: 48px;
   --md-text-font: "MiSans";
@@ -8,6 +7,11 @@
 }
 
 .ss09 { font-feature-settings: 'ss09' on; }
+
+.md-content__inner.md-typeset p:not([align]):not(figcaption p),
+.md-content__inner.md-typeset ul li:not([align]):not(figcaption p) {
+  text-align: justify;
+}
 
 @font-face {
   font-family: "MiSans";
