@@ -201,11 +201,11 @@ generate:
 打字动画
 
 ```markdown { linenums="0" }
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Heelo,+I'm+liWanr!;Welcome+to+my+Website.;Every+nobody+is+somebody.)
+![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hello,+I'm+liWanr!;Welcome+to+my+Website.;Every+nobody+is+somebody.)
 ```
 
 ///html | div.result
 
-![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Heelo,+I'm+liWanr!;Welcome+to+my+Website.;Every+nobody+is+somebody.)
+![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hello,+I'm+liWanr!;Welcome+to+my+Website.;Every+nobody+is+somebody.)
 
 ///
