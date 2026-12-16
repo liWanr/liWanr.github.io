@@ -27,15 +27,24 @@ title: 屌爆了的网站
 ### 娱乐至上
 
 -   [**厂长资源**](https://www.czzy.site/){ title="电影电视剧动漫" } /
-    [**6V电影网**](https://www.6v520.com/)
+    [6V电影网](https://www.6v520.com/) /
+    [硬核指南](https://yinghezhinan.com/)
 
 -   [**Discord**](https://discord.com/channels/@me) /
-    [**YouTube**](https://www.youtube.com/) /
-    [DouYin](https://www.douyin.com/?recommend=1) /
+    [Instagram](https://www.instagram.com/) /
+    [Facebook](https://www.facebook.com/) /
+    [X](https://x.com/) /
+    [Reddit](https://www.reddit.com/) /
+    [知乎](https://www.zhihu.com/)
+
+-   [**YouTube**](https://www.youtube.com/) /
+    [Twitch](https://www.twitch.tv/) /
     [Bilibili](https://www.bilibili.com/) /
+    [DouYin](https://www.douyin.com/?recommend=1) /
+    [TikTok](https://www.tiktok.com/)
 
 -   [**Z-Library**](https://zh.z-library.sk/) /
-    [**S.H.I.T**](https://shitjournal.org/)
+    [S.H.I.T](https://shitjournal.org/)
 
 ---
 
