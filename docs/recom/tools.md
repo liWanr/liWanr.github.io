@@ -15,9 +15,9 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 ///html | div.grid.cards
 
--   ### Nexttrace
+-   ### NextTrace
 
-    [![Website Favicon](https://favicon.run/favicon?domain=opensource.org&sz=256){ style="width: 16px; height: 16px;" }](https://opensource.org/)
+    [:local-osi:](https://opensource.org/)
 
     :lucide-mouse-pointer-click:
     [**GitHub地址**](https://github.com/nxtrace/NTrace-core)
@@ -31,25 +31,6 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
     - 支持平台: Windows / macOS / Linux
 
     - 开源协议: GPL-3.0 license
-
-///
-
-///html | div.grid.cards
-
--   ### enhanced-FaaS-in-China
-
-    [:local-osi:](https://opensource.org/)
-    
-    :lucide-mouse-pointer-click:
-    [**GitHub 仓库地址**](https://github.com/xingpingcn/enhanced-FaaS-in-China)
-
-    ---
-
-    只需将 CNAME 记录从官方记录更改为我制作的记录, 即可提高托管在 Cloudflare、Vercel 或 Netlify 上的网页在中国的访问速度和稳定性。
-
-    提升部署在 cloudflare、vercel 或 netlify 的网页在中国的访问速度和稳定性
-
-    - 开源协议: MIT license
 
 ///
 
@@ -192,42 +173,27 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 ///html | div.grid.cards
 
--   ### PixPin
-
-    :lucide-mouse-pointer-click:
-    [**官方网站**](https://pixpin.cn/) |
-    [**下载链接**](https://pixpin.cn/download/)
-
-    ---
-
-    名字来源于「Pixel Pin」，PixPin 为截图和贴图两大功能为核心做了大量的优化功能，目标是提升用户在工作时的工作效率，无论用户使用电脑做何种工作，都可以使用PixPin提高工作效率。
-
-    - 支持平台：Windows、macOS
-
-    - 收费情况：非完全免费，少部分高级功能采用订阅制收费
-
-    - 核心功能：截图、录制动图、贴图、标注、文字/表格/公式/识别、翻译、智能擦除
-
-    - 使用场景：设计师、软件开发者、项目经理、教育工作者、市场营销人员
-
-///
-
-///html | div.grid.cards
-
--   ### Vibe Coding cn
+-   ### Mister Download Manager
 
     [:local-osi:](https://opensource.org/)
-    
+
     :lucide-mouse-pointer-click:
-    [**GitHub 仓库地址**](https://github.com/2025Emma/vibe-coding-cn)
-    | [**TG 交流群**](https://t.me/glue_coding)
-    | [**TG 频道**](https://t.me/tradecat_ai_channel)
+    [**GitHub 仓库地址**](https://github.com/anefzaoui/misterdownloadmanager)
+    | [**官方网站**](https://misterdownloadmanager.com/)
 
     ---
 
-    Vibe Coding = 规划驱动 + 上下文固定 + AI 结对执行, 让「从想法到可维护代码」变成一条可审计的流水线, 而不是一团无法迭代的巨石文件。旨在帮助开发者丝滑地将想法变为现实。
+    一款基于 Rust 开发的免费开源下载管理器，参考 Internet Download Manager（IDM）的设计，旨在成为现代化的 IDM 替代品。支持多线程下载、断点续传、浏览器接管、下载队列及定时任务，还可下载网页视频、音频、图片画廊，以及 BT 种子和磁力链接。
 
-    - 开源协议: Security / MIT license
+    支持下载限速、代理设置、批量抓取和文件分类管理，也可在 NAS 或服务器上运行，并通过手机远程管理下载任务。
+
+    - 开源协议: GPL-3.0 license
+
+    - 支持平台: Windows / macOS / Linux / Android
+
+    - 核心功能: 多线程下载、断点续传、浏览器接管、视频下载、BT 下载、下载队列、定时任务
+
+    - 特色: 免费开源、无广告、无需注册账号，支持多语言和主题自定义
 
 ///
 
@@ -269,21 +235,17 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
     一个将 macOS 刘海转变为「动态交互区域」的开源工具, 灵感来源于 iPhone 的灵动岛。它可以在刘海位置提供音乐控制、文件暂存、系统状态显示等功能, 让原本无用的刘海变成一个实用的多功能中心。
 
-    - 开源协议: GPL-3.0 license / Security policy
+    - 开源协议: GPL-3.0 license
     
     - 支持平台: macOS
         
     - 特点: 原生 SwiftUI 开发、界面动画流畅、社区活跃、持续更新
 
-    - 看看我的贡献:
-    [**GitHub PR**](https://github.com/TheBoredTeam/boring.notch/pull/1075)
-    | [**Crowdin**](https://zh.crowdin.com/project/boring-notch/activity-stream)
-
 ///
 
 ///html | div.grid.cards
 
--   ### XiaoMusic
+-   ### Songloft
 
     [:local-osi:](https://opensource.org/)
     
@@ -293,13 +255,35 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
     ---
 
-    专为「无限听歌」打造, 旨在通过摆脱对单一音响设备的依赖, 解放 小爱音响 等智能音响设备。无论你是喜欢在家中沉浸式听歌, 还是需要通过不同平台享受音乐, XiaoMusic 都能够提供一个无缝的音乐播放体验, 真正做到 随时随地、畅享音乐。
+    专为「无限听歌」打造, 旨在通过摆脱对单一音响设备的依赖, 解放 小爱音响 等智能音响设备。无论你是喜欢在家中沉浸式听歌, 还是需要通过不同平台享受音乐, Songloft 都能够提供一个无缝的音乐播放体验, 真正做到 随时随地、畅享音乐。
 
     - 开源协议: MIT license
 
     - 核心功能: 播放控制、播放模式、歌单管理、收藏功能等
 
     - 支持格式: mp3 / flac / wav / ape / ogg / m4a
+
+///
+
+///html | div.grid.cards
+
+-   ### PixPin
+
+    :lucide-mouse-pointer-click:
+    [**官方网站**](https://pixpin.cn/) |
+    [**下载链接**](https://pixpin.cn/download/)
+
+    ---
+
+    名字来源于「Pixel Pin」，PixPin 为截图和贴图两大功能为核心做了大量的优化功能，目标是提升用户在工作时的工作效率，无论用户使用电脑做何种工作，都可以使用PixPin提高工作效率。
+
+    - 支持平台：Windows、macOS
+
+    - 收费情况：非完全免费，少部分高级功能采用订阅制收费
+
+    - 核心功能：截图、录制动图、贴图、标注、文字/表格/公式/识别、翻译、智能擦除
+
+    - 使用场景：设计师、软件开发者、项目经理、教育工作者、市场营销人员
 
 ///
 
