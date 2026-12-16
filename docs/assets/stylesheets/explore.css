@@ -26,7 +26,7 @@
       .explore-title { overflow: hidden; margin: .4rem 0 0; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap }
       .explore-title sup { line-height: 0 }
 
-      &.explore-pending { opacity: 0; transform: translateY(36px) }
+      &.explore-pending { opacity: 0; transform: translateY(36px); pointer-events: none; cursor: default }
 
       &.explore-visible {
         --t: 1s cubic-bezier(.16, 1, .3, 1);
