@@ -199,8 +199,13 @@ small { font-feature-settings: 'ss04' off; }
     counter-reset: item;
     > li {
       position: relative;
+      display: flow-root;
       padding-left: 1em;
       list-style: none;
+
+      > :first-child { margin-top: 0; }
+      > :last-child,
+      > :last-child :last-child { margin-bottom: 0; }
 
       &::before {
         position: absolute;
@@ -223,7 +228,7 @@ small { font-feature-settings: 'ss04' off; }
       &::after {
         position: absolute;
         top: 6px;
-        bottom: 1px;
+        bottom: calc(4.2px - .4em);
         left: -0.36em;
         width: 1px;
         margin-top: 2em;
