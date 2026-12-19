@@ -32,7 +32,7 @@ title: 屌爆了的博客
 -   [**碎言**](https://www.suiyan.cc/)
     { title="几时归去, 作个闲人。对一张琴, 一壶酒, 一溪云。" }
 
--   [**孤斗**](https://d-d.design/)
+-   [**孤鬥**](https://d-d.design/)
     { title="做自己, 不隨波逐流, 不妥協" }
 
 -   [**白熊阿丸的小屋**](https://blog.bxaw.name/)
