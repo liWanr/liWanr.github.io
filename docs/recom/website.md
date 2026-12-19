@@ -70,6 +70,9 @@ title: 屌爆了的网站
     [Debian](http://cdimage.debian.org/cdimage/archive/) /
     [CentOS](https://vault.centos.org/)
 
+-   [LuvVoice](https://luvvoice.com/zh) /
+    [阅读时间计算器](https://miniwebtool.com/zh-cn/阅读时间计算器/)
+
 ---
 
 ### 一生归属
