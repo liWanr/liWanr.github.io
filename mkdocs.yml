@@ -38,7 +38,6 @@ theme:
     repo: simple/github
     tag:
       default: lucide/hash
-  favicon: assets/avatar.webp        # 设置浏览器标签页或标题栏显示的图标
   code:
     fold:
       enabled: true
