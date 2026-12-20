@@ -40,9 +40,6 @@ title: 屌爆了的博客
 
 -   [**太隐**](https://wangyurui.com/)
     { title="一个人的思想发育史就是他的阅读史" }
-
--   [**再花**](https://flowersink.com/)
-    { title="好耶！是再花猫猫头ฅ•ω•ฅ" }
 ///
 
 ## 群*
@@ -73,10 +70,19 @@ title: 屌爆了的博客
 
 ## 赛博邻居
 
-///html | small
-:octicons-light-bulb-16:
-以下是**我的博客邻居**，欢迎交换链接。
-///
+| Blog Name | WebSite | Intro | Avatar |
+|:-:|:-:|:-:|:-:|
+| `liWanr` | `https://liwanr.com` | `Every nobody is Somebody.` | <div class="avatar-switch"><img id="blog-avatar" src="/assets/avatar.webp" width="64" alt="avatar"><br><span id="avatar-toggle" style="cursor: pointer;">切换</span></div> |
+
+<script>
+document.addEventListener("click", (event) => {
+    if (event.target.id !== "avatar-toggle") return;
+    const avatar = document.getElementById("blog-avatar");
+    avatar.src = avatar.src.includes("avatar-dark.webp")
+        ? "/assets/avatar.webp"
+        : "/assets/avatar-dark.webp";
+});
+</script>
 
 ///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
 
