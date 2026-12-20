@@ -1,8 +1,7 @@
-<svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
- <g>
-  <rect width="64" height="64" x="0" y="0" opacity="0"/>
-  <path d="M43 8H56V56V56C48.8203 56 43 50.1797 43 43V8Z" fill="currentColor"/>
-  <path d="M25 8H39V42C39 49.732 32.732 56 25 56V56V8Z" fill="currentColor"/>
-  <path d="M8 8H21V56H8V8Z" fill="currentColor"/>
- </g>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_16_172)">
+<path d="M47 0H64V64H58C51.9249 64 47 59.0751 47 53V0Z" fill="currentColor"/>
+<path d="M23 0H41V53C41 59.0751 36.0751 64 30 64H23V0Z" fill="currentColor"/>
+<path d="M0 0H17V64H0V0Z" fill="currentColor"/>
+</g>
 </svg>
