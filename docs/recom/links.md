@@ -78,9 +78,10 @@ title: 屌爆了的博客
 document.addEventListener("click", (event) => {
     if (event.target.id !== "avatar-toggle") return;
     const avatar = document.getElementById("blog-avatar");
-    avatar.src = avatar.src.includes("avatar-dark.webp")
-        ? "/assets/avatar.webp"
-        : "/assets/avatar-dark.webp";
+    const lightbox = avatar.closest("a.glightbox");
+    const newSrc = avatar.src.includes("avatar-dark.webp")? "/assets/avatar.webp":"/assets/avatar-dark.webp";
+    avatar.src = newSrc;
+    if (lightbox) lightbox.href = newSrc;
 });
 </script>
 
