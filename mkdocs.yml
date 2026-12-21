@@ -38,6 +38,7 @@ theme:
     repo: simple/github
     tag:
       default: lucide/hash
+  favicon: assets/images/favicon.png
   code:
     fold:
       enabled: true
