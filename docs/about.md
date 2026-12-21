@@ -17,7 +17,7 @@ hide: [navigation, path]
 -   :lucide-bug-play: **框架生成**
 
     基于静态网站生成器
-    [Zensical](https://zensical.org/) <small>`v0.1.6`</small>
+    [Zensical](https://zensical.org/) <small>`v0.1.7`</small>
 
 -   :lucide-cloud-upload: **托管平台**
 
