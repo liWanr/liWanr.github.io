@@ -120,4 +120,28 @@ document.addEventListener("click", (event) => {
 
 -   [DionisApollo](https://dionisapollo.github.io/)
 
+-   [UpXuu's blog](https://upxuu.com)
+    { title="逐光而上" }
+
+-   [懋和道人](https://blog.dao.js.cn/)
+    { title="李懋和，俗名李栋梁。书法、国画爱好者，互联网安全与前端建设者。" }
+
+-   [核桃小屋](https://www.htaoo.com)
+    { title="生活，处处有惊喜" }
+
+-   [巳忆笔记](https://lleft.cn/)
+    { title="记住所有美好回忆" }
+
+-   [且听书吟](https://yufan.me)
+    { title="诗与梦想的远方" }
+
+-   [帧知拙见Framecode](https://framecode.top/)
+    { title="独立思考，明辨是非。" }
+
+-   [HJZ的博客](https://blog.hjz0713.cn/)
+    { title="Never stop thinking!" }
+
+-   [荒野孤灯](https://www.80srz.com)
+    { title="荒野中的一盏孤灯，照亮夜里依然前行的人们!" }
+
 ///
