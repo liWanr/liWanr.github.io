@@ -70,20 +70,9 @@ title: 屌爆了的博客
 
 ## 赛博邻居
 
-| Blog Name | WebSite | Intro | Avatar |
-|:-:|:-:|:-:|:-:|
-| `liWanr` | `https://liwanr.com` | `Every nobody is Somebody.` | <div class="avatar-switch"><img id="blog-avatar" src="/assets/avatar.webp" width="64" alt="avatar"><br><span id="avatar-toggle" style="cursor: pointer;">切换</span></div> |
-
-<script>
-document.addEventListener("click", (event) => {
-    if (event.target.id !== "avatar-toggle") return;
-    const avatar = document.getElementById("blog-avatar");
-    const lightbox = avatar.closest("a.glightbox");
-    const newSrc = avatar.src.includes("avatar-dark.webp")? "/assets/avatar.webp":"/assets/avatar-dark.webp";
-    avatar.src = newSrc;
-    if (lightbox) lightbox.href = newSrc;
-});
-</script>
+| Blog Name | WebSite | Intro | RSS | Avatar |
+|:-:|:-:|:-:|:-:|:-:|
+| liWanr | https://<!-- -->liwanr.com | Every nobody is Somebody. | [:lucide-rss:](/rss.xml) | ![avatar](/assets/avatar.webp){ width="64" .movie-links } |
 
 ///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
 
