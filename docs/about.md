@@ -21,12 +21,11 @@ hide: [navigation, path]
 
 ///html | div
 
-**图标尺寸说明**
+**图标说明**
 
-- 图标比例采用 $n\times n$ 的正方形
-- 实际图标比例为 $S=\frac{5n}{8}$
+- 图标比例采用 $n\times n$ 的正方形，实际图标比例为 $S=\frac{5n}{8}$
 - 画布四周的留白均为 $M=\frac{n-S}{2}=\frac{3n}{16}$
-- 实际图标由三个宽高相同的矩形横向排列组成
+- 图标由三个宽高相同的矩形横向排列组成，第一个代表 `l`, 后两个组合在一起代表 `W`
 
 ///
 
@@ -34,7 +33,7 @@ hide: [navigation, path]
 
 **实际图标几何设计**
 
-- 矩形高度为 $H=S=\frac{5n}{8}$，宽度为 $W=\frac{S}{4}=\frac{5n}{32}$
+- 矩形高度为 $H_i=S=\frac{5n}{8}$，宽度为 $W_i=\frac{S}{4}=\frac{5n}{32}$
 - 各矩形间距为 $G=\frac{S}{8}=\frac{5n}{64}$
 - 第二个矩形右下角、第三个矩形左下角做圆角处理，圆角半径为 $R=\frac{5n}{32}$，其余角保持直角
 
@@ -44,8 +43,8 @@ hide: [navigation, path]
 
 **海报结构说明**
 
-- 海报构图根据实际图标尺寸设计，最终为 $W_2\times{n}$ 的横向构图
-- 海报宽度为 $W_2=2M+3S+2G=\frac{3S}{5}+3S+\frac{S}{4}=\frac{77S}{20}$
+- 海报构图根据实际图标尺寸设计，最终为 $W_p\times{n}$ 的横向构图
+- 海报宽度为 $W_p=2M+3S+2G=\frac{3S}{5}+3S+\frac{S}{4}=\frac{77S}{20}$
 - 海报内部左侧为图标，右侧为 Slogan 文本， 字体为 [MiSans](https://hyperos.mi.com/font)
 - Slogan 分为 `EVERY NOBODY IS` / `SOMEBODY` 两行，行间距 $125\%$
 
@@ -56,7 +55,7 @@ hide: [navigation, path]
 **海报与全尺寸图标几何设计**
 
 - 海报内容四周留白均为 $M=\frac{3S}{10}$，图标与文本框的间距 $G=\frac{S}{8}$
-- 文本框宽度为 $T_w=2S+G=\frac{17S}{8}$，字体采用 MiSans
+- 文本框宽度为 $W_t=2S+G=\frac{17S}{8}$，高度为 $H_i=S=\frac{5n}{8}$
 - 第一行字号为 $F_1=\frac{G}{2}=\frac{S}{16}$，第二行为 $F_2=\frac{S}{8}$
 - 全尺寸图标无留白，即全尺寸实际比例也为 $n\times n$
 
