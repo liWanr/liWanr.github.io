@@ -1,7 +1,7 @@
-<svg viewBox="0 0 66 66" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 2048 2048" xmlns="http://www.w3.org/2000/svg">
 <g>
-<path d="M49 0H66V66V66C56.6112 66 49 58.3888 49 49V0Z" fill="currentColor"/>
-<path d="M24 0H42V48C42 57.9411 33.9411 66 24 66V66V0Z" fill="currentColor"/>
-<path d="M0 0H17V66H0V0Z" fill="currentColor"/>
+<path d="M1536 0H2048V2048V2048C1765.23 2048 1536 1818.77 1536 1536V0Z" fill="currentColor"/>
+<path d="M768 0H1280V1536C1280 1818.77 1050.77 2048 768 2048V2048V0Z" fill="currentColor"/>
+<path d="M0 0H512V2048H0V0Z" fill="currentColor"/>
 </g>
 </svg>
