@@ -25,6 +25,8 @@ extra_css:
   - assets/stylesheets/extra.css
 
 extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - assets/javascripts/mathjax.js
   - path: assets/javascripts/extra.js
     defer: true
 
@@ -103,6 +105,8 @@ markdown_extensions:
       slugify: !!python/object/apply:pymdownx.slugs.slugify
         kwds:
           case: lower
+  - pymdownx.arithmatex:
+      generic: true
   - pymdownx.blocks.tab:                    # 新，内容标签页
       alternate_style: true
       combine_header_slug: true

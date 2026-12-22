@@ -72,7 +72,7 @@ title: 屌爆了的博客
 
 | Blog Name | WebSite | Intro | RSS | Avatar |
 |:-:|:-:|:-:|:-:|:-:|
-| liWanr | https://<!-- -->liwanr.com | Every nobody is Somebody. | [:lucide-rss:](/rss.xml) | ![avatar](/assets/avatar.webp){ width="64" .movie-links } |
+| liWanr | https://<!-- -->liwanr.com | Every nobody is Somebody. | [:lucide-rss:](/rss.xml) | ![avatar](/assets/avatar.webp){ width="64" .movie-links } <br> [更多](/about/#图标设计) |
 
 ///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
 
