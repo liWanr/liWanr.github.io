@@ -102,7 +102,7 @@ title: 屌爆了的博客
     { title="万物合鸣·独守一荒" }
 
 -   [Qvi](https://qvixxxi.github.io/)
-    { title="万物合鸣·独守一荒" }
+    { title="Qvi 的个人博客，记录开发、部署与日常折腾。" }
 
 -   [Sunrise's Blog](https://wowtang.top)
     { title="心境自成天地，地狱可化作桃源，天堂也能沦为苦海。" }
@@ -132,5 +132,8 @@ title: 屌爆了的博客
 
 -   [荒野孤灯](https://www.80srz.com)
     { title="荒野中的一盏孤灯，照亮夜里依然前行的人们!" }
+
+-   [Ming Blog](https://mingblog.site/)
+    { title="记录生活里 值得凝视的瞬间" }
 
 ///
