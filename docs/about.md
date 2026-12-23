@@ -35,7 +35,7 @@ hide: [navigation, path]
 
 - 图标各矩形高度 $H_i=S=\frac{5n}{8}$，各矩形宽度 $W_i=\frac{S}{4}=\frac{5n}{32}$
 - 各矩形间距 $G=\frac{S}{8}=\frac{5n}{64}$
-- 第二个矩形右下角、第三个矩形左下角做圆角处理，圆角半径 $R=\frac{5n}{32}$，其余角保持直角
+- 第二个矩形右下角、第三个矩形左下角取椭圆四分之一弧作圆角，椭圆水平半轴 $R_x=W=\frac{5n}{32}$，垂直半轴 $R_y=\frac{7W}{4}=\frac{35n}{128}$
 
 ///
 
@@ -63,19 +63,31 @@ hide: [navigation, path]
 
 ////
 
-////html | div.grid[style='grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));']
+////html | div.grid[style='grid-template-columns: repeat(auto-fit, minmax(min(100%, 5rem), 1fr));']
 
-///html | figcaption[align="center"]
-![256×256](/assets/avatar.webp){ width="128" } <br> **推荐 256×256**
+///html | span[style='grid-column: span 1;' align="center"]
+![avatar 256×256](/assets/avatar.webp){ width="128" }
+
+<figcaption><u><strong>推荐 256×256</strong></u></figcaption>
 ///
 
-///html | figcaption[align="center"]
-![616×256](/assets/images/about/poster.webp){ width="308" } <br> 海报 616×256
+///html | span[style='grid-column: span 1;' align="center"]
+![fullsize 256×256](/assets/images/about/fullsize.webp){ width="128" }
+
+<figcaption>全尺寸 256×256</figcaption>
 ///
 
-///html | figcaption[align="center"]
-![256×256](/assets/images/about/fullsize.webp){ width="128" } <br> 全尺寸 256×256
-////
+///html | span[style='grid-column: span 2;' align="center"]
+![poster 616×256](/assets/images/about/poster.webp){ width="308" }
+
+<figcaption>海报 616×256</figcaption>
+///
+
+///html | span[style='grid-column: span 2;' align="center"]
+![experiment poster 616×256](/assets/images/about/experiment-poster.webp){ width="308" }
+
+<figcaption>实验性海报 616×256</figcaption>
+///
 
 ////
 
