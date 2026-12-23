@@ -112,9 +112,6 @@ title: 屌爆了的博客
 -   [UpXuu's blog](https://upxuu.com)
     { title="逐光而上" }
 
--   [懋和道人](https://blog.dao.js.cn/)
-    { title="李懋和，俗名李栋梁。书法、国画爱好者，互联网安全与前端建设者。" }
-
 -   [核桃小屋](https://www.htaoo.com)
     { title="生活，处处有惊喜" }
 
@@ -135,5 +132,11 @@ title: 屌爆了的博客
 
 -   [Ming Blog](https://mingblog.site/)
     { title="记录生活里 值得凝视的瞬间" }
+
+-   [目的地-Destination](https://chrison.cn)
+    { title="前程似锦、未来可期、寻得良人、共赴白头，祝你也祝我。" }
+
+-   [kn007的个人博客](https://kn007.net/)
+    { title="kn007的个人博客，抒发心情，折腾wordpress，偶尔的遐想，音乐骚人，喜欢小动物，爱护自然，西片迷，帮忙折腾" }
 
 ///
