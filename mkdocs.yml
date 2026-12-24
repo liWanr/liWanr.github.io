@@ -82,11 +82,13 @@ theme:
 # 扩展
 markdown_extensions:
   - abbr                                    # 启用缩写支持
+  - admonition
   - attr_list                               # 启用属性列表（用于按钮、class 等）
   - def_list                                # 启用定义列表语法
   - footnotes                               # 启用脚注语法支持
   - md_in_html                              # 允许在 HTML 中写 Markdown
   - tables                                  # 启用 Markdown 表格支持
+  - pymdownx.details
   - pymdownx.blocks.admonition              # 新，警示块
   - pymdownx.blocks.caption                 # 新，图片标题与对齐支持
   - pymdownx.blocks.definition              # 新，定义块
@@ -98,6 +100,7 @@ markdown_extensions:
   - pymdownx.mark                           # 文本高亮标记
   - pymdownx.progressbar                    # 进度条语法
   - pymdownx.smartsymbols                   # 将某些字符序列转换为相应的符号，例如版权符号或分数
+  - pymdownx.superfences
   - pymdownx.tilde                          # 删除线与下标语法
   - toc:                                    # 启用目录锚点永久链接
       permalink: "#"
@@ -236,6 +239,7 @@ nav:
       - tech/WiKi/dnsExplain.md
       - tech/WiKi/dualBootTimeSync.md
       - tech/WiKi/executionBreakdown.md
+      - tech/WiKi/comments.md
     - VPN:
       - tech/VPN/bleachWrt.md
       - tech/VPN/immortalWrt.md

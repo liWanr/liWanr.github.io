@@ -324,3 +324,22 @@ a.mdx-announcement__message {
 }
 
 .md-content__inner .grid.cards ul ul { list-style-type: disc; }
+
+/* Twikoo 输入框字体修复 */
+#tcomment.twikoo .tk-input--small .tk-input-group__prepend,
+#tcomment.twikoo .tk-input--small .tk-input-group__append,
+#tcomment.twikoo .tk-input--small .tk-input__inner,
+#tcomment.twikoo .tk-input__inner,
+#tcomment .twikoo .tk-input--small .tk-input-group__prepend,
+#tcomment .twikoo .tk-input--small .tk-input-group__append,
+#tcomment .twikoo .tk-input--small .tk-input__inner,
+#tcomment .twikoo .tk-input__inner {
+    font-size: 0.75rem !important;
+}
+
+.tk-owo-emotion {
+    width: 24px !important;
+    height: 24px !important;
+    object-fit: contain;
+    vertical-align: middle;
+}

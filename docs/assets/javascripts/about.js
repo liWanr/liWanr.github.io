@@ -21,7 +21,7 @@ document.getElementById('rss-ring-form').addEventListener('submit', async (e) =>
   const email = emailEl.value.trim();
 
   if (!EMAIL_REGEX.test(email)) return messageEl.textContent = '邮箱格式不正确，请检查后重试';
-  if (!privacyEl.checked) return messageEl.textContent = '请先阅读并勾选同意隐私政策';
+  if (!privacyEl.checked) return messageEl.textContent = '请先阅读并勾选同意隐私声明';
   if (!turnstileToken) return messageEl.textContent = '请等待人机验证...如果长时间未响应，请刷新页面重试';
 
   messageEl.textContent = '提交中，请稍后...如果长时间未响应，请刷新页面重试';

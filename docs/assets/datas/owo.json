@@ -1,0 +1,421 @@
+{
+  "Emoji": {
+    "type": "emoji",
+    "container": [
+      { "icon": "😂", "text": "" },
+      { "icon": "😀", "text": "" },
+      { "icon": "😅", "text": "" },
+      { "icon": "😊", "text": "" },
+      { "icon": "🙂", "text": "" },
+      { "icon": "🙃", "text": "" },
+      { "icon": "😌", "text": "" },
+      { "icon": "😍", "text": "" },
+      { "icon": "😘 ", "text": "" },
+      { "icon": "😜", "text": "" },
+      { "icon": "😝", "text": "" },
+      { "icon": "😏", "text": "" },
+      { "icon": "😒", "text": "" },
+      { "icon": "🙄", "text": "" },
+      { "icon": "😳 ", "text": "" },
+      { "icon": "😡", "text": "" },
+      { "icon": "😔", "text": "" },
+      { "icon": "😫", "text": "" },
+      { "icon": "😱", "text": "" },
+      { "icon": "😭", "text": "" },
+      { "icon": "💩", "text": "" },
+      { "icon": "👻", "text": "" },
+      { "icon": "🙌", "text": "" },
+      { "icon": "🖕", "text": "" },
+      { "icon": "👍", "text": "" },
+      { "icon": "👫", "text": "" },
+      { "icon": "👬", "text": "" },
+      { "icon": "👭", "text": "" },
+      { "icon": "🌚", "text": "" },
+      { "icon": "🌝", "text": "" },
+      { "icon": "🙈", "text": "" },
+      { "icon": "💊", "text": "" },
+      { "icon": "😶", "text": "" },
+      { "icon": "🙏", "text": "" },
+      { "icon": "🍦", "text": "" },
+      { "icon": "🍉", "text": "" },
+      { "icon": "😣", "text": "" }
+    ]
+  },
+  "微信": {
+    "type": "image",
+    "container": [ 
+      {
+        "text": "Doge",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/doge_android_7021.png'>"
+      }, {
+        "text": "Yeah!",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/15/yeah-wechat-android7021-emojipedia-wechat-android7021-emojipedia.png'>"
+      }, {
+        "text": "Angry",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/angry_ios_802.png'>"
+      }, {
+        "text": "Awesome",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/awesome_ios_802.png'>"
+      }, {
+        "text": "Awkward",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/awkward_ios_802.png'>"
+      }, {
+        "text": "Bah！R",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/bahr_ios_802.png'>"
+      }, {
+        "text": "Bah！L",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/bahl_ios_802.png'>"
+      }, {
+        "text": "Beckon",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/beckon_ios_802.png'>"
+      }, {
+        "text": "Beer",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/beer_ios_802.png'>"
+      }, {
+        "text": "Blessing",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/blessing_ios_802.png'>"
+      }, {
+        "text": "Blush",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/blush_ios_802.png'>"
+      }, {
+        "text": "Bomb",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/bomb_ios_802.png'>"
+      }, {
+        "text": "Boring",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/boring_ios_802.png'>"
+      }, {
+        "text": "Broken",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/broken_ios_802.png'>"
+      }, {
+        "text": "BrokenHeart",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/brokenheart_ios_802.png'>"
+      }, {
+        "text": "Bye",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/bye_ios_802.png'>"
+      }, {
+        "text": "Cake",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/cake_ios_802.png'>"
+      }, {
+        "text": "Chuckle",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/chuckle_ios_802.png'>"
+      }, {
+        "text": "Clap",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/clap_ios_802.png'>"
+      }, {
+        "text": "Cleaver",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/cleaver_ios_802.png'>"
+      }, {
+        "text": "Coffee",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/coffee_ios_802.png'>"
+      }, {
+        "text": "Commando",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/commando_ios_802.png'>"
+      }, {
+        "text": "Concerned",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/concerned_android_7021.png'>"
+      }, {
+        "text": "CoolGuy",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/coolguy_ios_802.png'>"
+      }, {
+        "text": "Cry",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/cry_ios_802.png'>"
+      }, {
+        "text": "Determined",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/determined_ios_802.png'>"
+      }, {
+        "text": "Dizzy",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/dizzy_ios_802.png'>"
+      },  {
+        "text": "Drool",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/drool_ios_802.png'>"
+      }, {
+        "text": "Drowsy",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/drowsy_ios_802.png'>"
+      }, {
+        "text": "Duh",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/duh_ios_802.png'>"
+      }, {
+        "text": "Emm",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/emm_ios_802.png'>"
+      }, {
+        "text": "Facepalm",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/facepalm_ios_802.png'>"
+      }, {
+        "text": "Fireworks",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/fireworks_ios_802.png'>"
+      }, {
+        "text": "Fist",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/fist_ios_802.png'>"
+      }, {
+        "text": "Flushed",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/flushed_ios_802.png'>"
+      }, {
+        "text": "Frown",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/frown_ios_802.png'>"
+      }, {
+        "text": "Gift",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/gift_ios_802.png'>"
+      }, {
+        "text": "GoForIt",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/goforit_ios_802.png'>"
+      }, {
+        "text": "Grimace",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/grimace_ios_802.png'>"
+      }, {
+        "text": "Grin",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/grin_ios_802.png'>"
+      }, {
+        "text": "Hammer",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/hammer_ios_802.png'>"
+      }, {
+        "text": "Happy",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/happy_ios_802.png'>"
+      }, {
+        "text": "Heart",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/heart_ios_802.png'>"
+      }, {
+        "text": "Hey",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/hey_ios_802.png'>"
+      }, {
+        "text": "Hug",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/hug_ios_802.png'>"
+      }, {
+        "text": "Hurt",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/hurt_ios_802.png'>"
+      }, {
+        "text": "Joyful",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/joyful_ios_802.png'>"
+      }, {
+        "text": "KeepFighting",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/keepfighting_ios_802.png'>"
+      }, {
+        "text": "Kiss",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/kiss_ios_802.png'>"
+      }, {
+        "text": "Laugh",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/laugh_ios_802.png'>"
+      }, {
+        "text": "Let Down",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/let-down_ios_802.png'>"
+      }, {
+        "text": "LetMeSee",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/letmesee_ios_802.png'>"
+      }, {
+        "text": "Lips",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/lips_ios_802.png'>"
+      }, {
+        "text": "Lol",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/lol_ios_802.png'>"
+      }, {
+        "text": "Moon",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/moon_ios_802.png'>"
+      }, {
+        "text": "MyBad",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/mybad_ios_802.png'>"
+      }, {
+        "text": "NoProb",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/noprob_ios_802.png'>"
+      }, {
+        "text": "NosePick",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/nosepick_ios_802.png'>"
+      }, {
+        "text": "OK",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/ok_ios_802.png'>"
+      }, {
+        "text": "OMG",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/omg_ios_802.png'>"
+      }, {
+        "text": "Onlooker",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/onlooker_ios_802.png'>"
+      }, {
+        "text": "Packet",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/packet_ios_802.png'>"
+      }, {
+        "text": "Panic",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/panic_ios_802.png'>"
+      }, {
+        "text": "Party",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/party_ios_802.png'>"
+      }, {
+        "text": "Peace",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/peace_ios_802.png'>"
+      }, {
+        "text": "Pig",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/pig_ios_802.png'>"
+      }, {
+        "text": "Pooh-pooh",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/pooh-pooh_ios_802.png'>"
+      }, {
+        "text": "Poop",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_poop.png'>"
+      }, {
+        "text": "Puke",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_puke.png'>"
+      }, {
+        "text": "Respect",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/15/respect-wechat-android7021-emojipedia-wechat-android7021-emojipedia.png'>"
+      }, {
+        "text": "Rose",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_rose.png'>"
+      }, {
+        "text": "Salute",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_salute.png'>"
+      }, {
+        "text": "Scold",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_scold.png'>"
+      }, {
+        "text": "Scowl",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_scowl.png'>"
+      }, {
+        "text": "Scream",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_scream.png'>"
+      }, {
+        "text": "Shake",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_shake.png'>"
+      }, {
+        "text": "Shhh",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_shhh.png'>"
+      }, {
+        "text": "Shocked",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_shocked.png'>"
+      }, {
+        "text": "Shrunken",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_shrunken.png'>"
+      }, {
+        "text": "Shy",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_shy.png'>"
+      }, {
+        "text": "Sick",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/sick_ios_802.png'>"
+      }, {
+        "text": "Sigh",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/15/sigh-wechat-android7021-emojipedia-wechat-android7021-emojipedia.png'>"
+      }, {
+        "text": "Silent",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_silent.png'>"
+      }, {
+        "text": "Skull",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_skull.png'>"
+      }, {
+        "text": "Sleep",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_sleep.png'>"
+      }, {
+        "text": "Slight",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_slight.png'>"
+      }, {
+        "text": "Sly",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_sly.png'>"
+      }, {
+        "text": "Smart",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/15/smart-wechat-android7021-emojipedia-wechat-android7021-emojipedia.png'>"
+      }, {
+        "text": "Smile",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_smile.png'>"
+      }, {
+        "text": "Smirk",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/15/smirk-wechat-android7021-emojipedia-wechat-android7021-emojipedia.png'>"
+      }, {
+        "text": "Smug",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_smug.png'>"
+      }, {
+        "text": "Sob",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_sob.png'>"
+      }, {
+        "text": "Speechless",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_speechless.png'>"
+      }, {
+        "text": "Sun",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_sun.png'>"
+      }, {
+        "text": "Surprise",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_surprise.png'>"
+      }, {
+        "text": "Sweat",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/sweat_ios_802.png'>"
+      }, {
+        "text": "Sweats",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/sweats_ios_802.png'>"
+      }, {
+        "text": "TearingUp",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_tearingup.png'>"
+      }, {
+        "text": "Terror",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_terror.png'>"
+      }, {
+        "text": "ThumbsDown",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_thumbsdown.png'>"
+      }, {
+        "text": "ThumbsUp",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_thumbsup.png'>"
+      }, {
+        "text": "Toasted",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_toasted.png'>"
+      }, {
+        "text": "Tongue",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_tongue.png'>"
+      }, {
+        "text": "Tremble",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_tremble.png'>"
+      }, {
+        "text": "Trick",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_trick.png'>"
+      }, {
+        "text": "Twirl",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_twirl.png'>"
+      }, {
+        "text": "Watermelon",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/watermelon_ios_802.png'>"
+      }, {
+        "text": "Waddle",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_waddle.png'>"
+      }, {
+        "text": "Whimper",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_whimper.png'>"
+      }, {
+        "text": "Wilt",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/14/emojipedia_wechat_ios_802_wilt.png'>"
+      }, {
+        "text": "Worship",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/worship_ios_802.png'>"
+      }, {
+        "text": "Wow",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/wow_ios_802.png'>"
+      }, {
+        "text": "Yawn",
+        "icon": "<img src='https://em-content.zobj.net/content/2021/02/20/yawn_ios_802.png'>"
+      }
+    ]
+  },
+  "颜文字": {
+    "type": "emoticon",
+    "container": [
+      { "icon": "OωO", "text": "Author: DIYgod" },
+      { "icon": "|´・ω・)ノ", "text": "Hi" },
+      { "icon": "ヾ(≧∇≦*)ゝ", "text": "开心" },
+      { "icon": "(☆ω☆)", "text": "星星眼" },
+      { "icon": "（╯‵□′）╯︵┴─┴", "text": "掀桌" },
+      { "icon": "￣﹃￣", "text": "流口水" },
+      { "icon": "(/ω＼)", "text": "捂脸" },
+      { "icon": "∠( ᐛ 」∠)＿", "text": "给跪" },
+      { "icon": "(๑•̀ㅁ•́ฅ)", "text": "Hi" },
+      { "icon": "→_→", "text": "斜眼" },
+      { "icon": "୧(๑•̀⌄•́๑)૭", "text": "加油" },
+      { "icon": "٩(ˊᗜˋ*)و", "text": "有木有WiFi" },
+      { "icon": "(ノ°ο°)ノ", "text": "前方高能预警" },
+      { "icon": "(´இ皿இ｀)", "text": "我从未见过如此厚颜无耻之人" },
+      { "icon": "⌇●﹏●⌇", "text": "吓死宝宝惹" },
+      { "icon": "(ฅ´ω`ฅ)", "text": "已阅留爪" },
+      { "icon": "(╯°A°)╯︵○○○", "text": "去吧大师球" },
+      { "icon": "φ(￣∇￣o)", "text": "太萌惹" },
+      { "icon": "ヾ(´･ ･｀｡)ノ\"", "text": "咦咦咦" },
+      { "icon": "( ง ᵒ̌皿ᵒ̌)ง⁼³₌₃", "text": "气呼呼" },
+      { "icon": "(ó﹏ò｡)", "text": "我受到了惊吓" },
+      { "icon": "Σ(っ °Д °;)っ", "text": "什么鬼" },
+      { "icon": "( ,,´･ω･)ﾉ\"(´っω･｀｡)", "text": "摸摸头" },
+      { "icon": "╮(╯▽╰)╭ ", "text": "无奈" },
+      { "icon": "o(*////▽////*)q ", "text": "脸红" },
+      { "icon": "＞﹏＜", "text": "" },
+      { "icon": "( ๑´•ω•) \"(ㆆᴗㆆ)", "text": "" }
+    ]
+  }
+}

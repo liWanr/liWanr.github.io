@@ -1,54 +1,20 @@
-
 {% if page.meta.comments %}
-        <script src="https://giscus.app/client.js"
-            data-repo="liWanr/liWanr.github.io"
-            data-repo-id="R_kgDORB5gJQ"
-            data-category="General"
-            data-category-id="DIC_kwDORB5gJc4C5AjD"
-            data-mapping="pathname"
-            data-strict="0"
-            data-reactions-enabled="1"
-            data-emit-metadata="1"
-            data-input-position="top"
-            data-theme="preferred_color_scheme"
-            data-lang="zh-CN"
-            data-loading="lazy"
-            crossorigin="anonymous"
-            async>
-    </script>
-
-    <script>
-        new MutationObserver((_, obs) => {
-            document.querySelector(".giscus-frame").removeAttribute("title");
-            obs.disconnect();
-        }).observe(document.body, { childList: true, subtree: true });
-        
-        var giscus = document.querySelector("script[src*=giscus]")
-
-        var palette = __md_get("__palette")
-        if (palette && typeof palette.color === "object") {
-        var theme = palette.color.scheme === "slate"
-            ? "transparent_dark"
-            : "light"
-
-        giscus.setAttribute("data-theme", theme) 
-        }
-
-        document.addEventListener("DOMContentLoaded", function() {
-            var ref = document.querySelector("[data-md-component=palette]")
-            ref.addEventListener("change", function() {
-                var palette = __md_get("__palette")
-                if (palette && typeof palette.color === "object") {
-                var theme = palette.color.scheme === "slate"
-                    ? "transparent_dark"
-                    : "light"
-
-                var frame = document.querySelector(".giscus-frame")
-                frame.contentWindow.postMessage(
-                    { giscus: { setConfig: { theme } } },
-                    "https://giscus.app"
-                )}
-            })
+  <div id="tcomment"></div>
+  <script>
+    (function () {
+      function init() {
+        twikoo.init({
+          envId: "https://twikoo.liwanr.com/",
+          el: "#tcomment"
         })
-    </script>
+      }
+
+      if (window.twikoo) return init()
+
+      var s = document.createElement("script")
+      s.src = "https://cdn.jsdelivr.net/npm/twikoo@2.0.22/dist/twikoo.min.js"
+      s.onload = init
+      document.head.appendChild(s)
+    })()
+  </script>
 {% endif %}

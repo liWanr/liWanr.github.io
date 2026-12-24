@@ -113,10 +113,11 @@ hide: [navigation, path]
     - 网站内容主要使用 [Markdown](https://commonmark.org/) 编写
     - 源码与站点资源均纳入 [Git](https://git-scm.com/) 版本管理
 
--   :lucide-type-outline: **字体样式**
+-   :lucide-type-outline: **其他**
 
-    - 常规文字采用 [小米字体](https://hyperos.mi.com/font)
-    - 等宽文字采用 [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
+    - 常规文字采用 [小米字体](https://hyperos.mi.com/font)，等宽文字采用 [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
+    - 评论区使用 [Vercel](https://vercel.com/) 服务器部署的 [Twikoo](https://twikoo.js.org/) 系统
+    - 订阅及评论提交使用 [Cloudflare](https://cloudflare.com/) 进行 Robot 验证
 
 ///
 
@@ -324,6 +325,6 @@ System Specs
 </form>
 
 <input type="checkbox" id="rss-ring-privacy-checkbox" />
-我已阅读并同意[隐私政策](/about/privacyPolicy/)。
+我已阅读并同意[隐私声明](/about/privacyPolicy/)。
 
 <script src="/assets/javascripts/about.js" defer></script>
