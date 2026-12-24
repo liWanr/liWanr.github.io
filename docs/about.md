@@ -108,16 +108,14 @@ hide: [navigation, path]
 -   :lucide-code-xml: **编码存储**
 
     - 使用 [VS Code](https://code.visualstudio.com/) 进行代码编写与维护
-
     - 网站内容主要使用 [Markdown](https://commonmark.org/) 编写
-
     - 源码与站点资源均纳入 [Git](https://git-scm.com/) 版本管理
 
 -   :lucide-type-outline: **字体样式**
 
     - 常规文字采用 [小米字体](https://hyperos.mi.com/font)
     - 等宽文字采用 [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
-    - ESSAYS 正文采用 [上图东观体](https://www.library.sh.cn/special/dongguanti/)。
+
 ///
 
 ## :lucide-history: 历程轨迹
@@ -125,17 +123,11 @@ hide: [navigation, path]
 ///tab | **2026年初**
 
 - 框架使用[**Zensical**](https://zensical.org/)，本地服务器部署 + [GitHub Pages](https://liwanr.github.io/) + [Vercel](https://vercel.com/) + [Netlify](https://netlify.com/)
-
 - 域名更为**liWanr.com**，网站更名**liWanr**
-
 - 迁移并整理之数据，继续写技术内容和经验分享
-
 - 26/03/22，增加评论功能，次日发表第一篇文
-
 - 26/07/06，增加订阅功能，并移除 Netlify 部署
-
 - 26/07/13，Zensical是半成品...所以复古了Mkdocs-material的大佬变更版[**MaterialX**](https://jaywhj.github.io/mkdocs-materialx/)
-
 - 26/09/26，Zensical更新了我想要的功能，遂再次迁移回Zensical
 
 ///
@@ -143,13 +135,9 @@ hide: [navigation, path]
 ///tab | **2024年底**
 
 - 框架使用[**Material for MkDocs**](https://squidfunk.github.io/mkdocs-material/)，本地服务器部署 + [GitHub Pages](https://liwanr.github.io/mkdocs/)
-
 - 域名未做更改，但中期将网站更名为**Easton**
-
 - 迁移并整理之前的数据，开始大量记录技术内容
-
 - 用[**Ngxin**](https://nginx.org/)部署静态文件服务
-
 - 后期个人原因较少写笔记，但一直热衷于修改样式
 
 ///
@@ -157,11 +145,8 @@ hide: [navigation, path]
 ///tab | **2024年中**
 
 - 框架使用[**Poetize**](https://poetize.cn/)(现在被开发者卖了)，在阿里云上部署
-
 - 域名更新为**liiiiy.cn**，后期网站更名**Yearn**
-
 - 少量记录技术经验，主要更新网站书签
-
 - 框架愈发臃肿，感觉偏离博客初衷，就放弃这个框架了，数据保留
 
 ///
@@ -169,11 +154,8 @@ hide: [navigation, path]
 ///tab | **2023年初**
 
 - 框架使用[**Halo**](https://www.halo.run/)，主题使用过[Hao](https://www.halo.run/store/apps/app-MgZJX)、[PIX](https://www.halo.run/store/apps/app-TUSTB)，在腾讯云和阿里云均有部署使用
-
 - 域名依旧是**liy666.cn**，网站依旧为**LiY**
-
 - 主要用于记录个人学习经验笔记
-
 - 服务器过期没续费，数据全部丢失，主要是也没有多少东西
 
 ///
@@ -181,11 +163,8 @@ hide: [navigation, path]
 ///tab | **2021年初**
 
 - 框架使用[**Notion**](https://www.notion.com/)，未使用服务器，使用的是官方云存档，有会员
-
 - 域名使用**liy666.cn**，网站取名为**LiY**
-
 - 主要用于记录比赛笔记与经验
-
 - 后续会员过期不给看笔记，跟客服沟通妄想导出，但客服不通人性，遂注销账号，属于是一怒之下怒了一下，数据全部丢失
 
 ///

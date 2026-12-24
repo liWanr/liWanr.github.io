@@ -7,8 +7,6 @@ date: 2026-10-18T03:36:50+08:00
 description: 武侠滤镜外，少林在滚滚红尘中化作时代巨轮，武当于深山古木间追寻水善利万物而不争
 ---
 
-<style>.md-content__inner { font-family: "ShangTu"; }</style>
-
 <h1 style="margin-bottom: 0px;">武·林</h1>
 
 <p style="margin-top: 0px;" markdown><small><em>:octicons-light-bulb-16:

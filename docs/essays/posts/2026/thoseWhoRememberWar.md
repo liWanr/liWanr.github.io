@@ -7,14 +7,6 @@ date: 2026-12-13T18:41:10+08:00
 description: 人类从战争中学会了许多道理，也留下了无数反战的作品。但从古老的战争叙事到今天的新闻报道，人类似乎始终没能摆脱相似的困境。
 ---
 
-<style>.md-content__inner { font-family: "ShangTu"; }</style>
-
-<link rel="stylesheet" href="https://unpkg.com/@arraypress/waveform-player/dist/waveform-player.css">
-
-<script src="https://unpkg.com/@arraypress/waveform-player"></script>
-
-<div data-waveform-player style="font-family: var(--md-text-font);" data-waveform-style="mirror" data-show-playback-speed="true" data-url="https://local.liwanr.com:2525/website/video/essays/2026/thoseWhoRememberWar.mp3" ></div>
-
 [@碎言](https://www.suiyan.cc/)问我做了《奥德赛》的观影功课，看完了不打算说几句吗？
 
 可我看完《奥德赛》电影其实没什么感觉，知道故事的始末总归会影响观看感受。特洛伊战争打完了，奥德修斯才踏上漫长的归途，战争是这段故事的背景，它决定了故事中许多人的命运。

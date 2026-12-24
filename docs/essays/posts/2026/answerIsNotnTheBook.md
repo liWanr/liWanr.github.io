@@ -7,8 +7,6 @@ date: 2026-08-02T23:10:32+08:00
 description: 如果一本书最后什么都没有教会我，却让我带着一个问题思考了很多天，甚至很多年，那它已经完成了自己的使命。至于答案...
 ---
 
-<style>.md-content__inner { font-family: "ShangTu"; }</style>
-
 <h1 style="margin-bottom: 0px;">不要试图在书里找答案</h1>
 
 <p style="margin-top: 0px;" markdown><small><em>RE《[承认吧，你其实根本不爱看书](https://blog.solazy.me/20260729/)》</em></small></p>

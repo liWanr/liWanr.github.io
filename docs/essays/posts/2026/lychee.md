@@ -7,8 +7,6 @@ date: 2026-08-13T19:23:01+08:00
 description: 荔枝甜不甜，尝一口就知道了，可我偏偏想给它写一份检测报告，写着写着，文章越来越像文章，却越来越不像文章。
 ---
 
-<style>.md-content__inner { font-family: "ShangTu"; }</style>
-
 <h1 style="margin-bottom: 0px;">快看！荔枝还在树上？哈哈哈</h1>
 
 <p style="margin-top: 0px;" markdown><small><em>《停》阅记</em></small></p>

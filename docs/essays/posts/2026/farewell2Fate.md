@@ -7,8 +7,6 @@ date: 2026-10-25T17:46:15+08:00
 description: 十年围城，十年归，我读到《荷马史诗》对命运的无力与悲壮，仿佛未来只是倒数。孤舟漂泊，冥府沉寂，天空降下一场血雨，我们都曾想告别倒数，为自己的未来留下预言外的痕迹。
 ---
 
-<style>.md-content__inner { font-family: "ShangTu"; }</style>
-
 <h1 style="margin-bottom: 0px;">孤舟、冥府与血雨的告别</h1>
 
 <p style="margin-top: 0px;" markdown><small><em>《荷马史诗[^1]》阅记</em></small></p>

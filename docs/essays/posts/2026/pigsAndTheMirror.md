@@ -7,8 +7,6 @@ date: 2026-04-25T23:21:30+08:00
 description: 动物们透过窗户，看着猪和人类坐在一起打牌、谈笑风生。他们的目光从猪移向人，再从人移向猪，最后，他们再也分不清哪个是哪个。
 ---
 
-<style>.md-content__inner { font-family: "ShangTu"; }</style>
-
 <h1 style="margin-bottom: 0px;">猪的镜子</h1>
 
 <p style="margin-top: 0px;" markdown><small><em>《动物庄园[^1]》阅记</em></small></p>
