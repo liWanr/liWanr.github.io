@@ -84,12 +84,14 @@ hide: [navigation, path]
 ///
 
 ///html | span[style='grid-column: span 2;' align="center"]
-![experiment poster 616×256](/assets/images/about/experiment-poster.webp){ width="308" }
+![experimental poster 616×256](/assets/images/about/experiment-poster.webp){ width="308" }
 
 <figcaption>实验性海报 616×256</figcaption>
 ///
 
 ////
+
+:lucide-lightbulb: 更多：[SVG](/assets/images/about/logo.svg) / [头像 2048×2048 PNG](/assets/images/about/2048×2048.png) / [实验性头像 2048×2048 PNG](/assets/images/about/experimental-2048×2048.png) / 接受邮件定制尺寸及格式
 
 ## :lucide-ev-charger: 提供动力
 
