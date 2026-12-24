@@ -99,7 +99,7 @@ hide: [navigation, path]
 -   :lucide-bug-play: **框架生成**
 
     基于静态网站生成器
-    [Zensical](https://zensical.org/) <small>`v0.1.7`</small>
+    [Zensical](https://zensical.org/) <small>`v0.1.8`</small>
 
 -   :lucide-cloud-upload: **托管平台**
 
@@ -127,10 +127,9 @@ hide: [navigation, path]
 - 框架使用[**Zensical**](https://zensical.org/)，本地服务器部署 + [GitHub Pages](https://liwanr.github.io/) + [Vercel](https://vercel.com/) + [Netlify](https://netlify.com/)
 - 域名更为**liWanr.com**，网站更名**liWanr**
 - 迁移并整理之数据，继续写技术内容和经验分享
-- 26/03/22，增加评论功能，次日发表第一篇文
-- 26/07/06，增加订阅功能，并移除 Netlify 部署
-- 26/07/13，Zensical是半成品...所以复古了Mkdocs-material的大佬变更版[**MaterialX**](https://jaywhj.github.io/mkdocs-materialx/)
-- 26/09/26，Zensical更新了我想要的功能，遂再次迁移回Zensical
+- 2026/03/22，基于 [giscus](https://giscus.app/) 增加评论功能，次日发表第一篇文
+- 2026/07/06，增加订阅功能，并移除 Netlify 部署
+- 2026/12/21，古法手搓全新的网站 Logo，发布图标设计说明
 
 ///
 
