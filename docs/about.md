@@ -325,6 +325,6 @@ System Specs
 </form>
 
 <input type="checkbox" id="rss-ring-privacy-checkbox" />
-我已阅读并同意[隐私声明](/about/privacyPolicy/)。
+我已阅读并同意[隐私声明](/about/privacyNotice/)。
 
 <script src="/assets/javascripts/about.js" defer></script>
