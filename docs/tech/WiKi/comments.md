@@ -15,122 +15,55 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
 ??? example "新回复通知"
 
     ```html
-    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',Arial,sans-serif;color:#111111;">
-    <tr><td align="center">
-        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
+    <style>
+    .msg p { margin: 0 !important }
+    .msg ol, .msg ul { margin: 0 !important; padding-left: 1.6em !important }
+    .msg li { margin: 0 !important }
+    .msg img { max-width: 100% }
+    .quote * { display: inline !important; margin: 0 !important; padding: 0 !important; font-size: 14px !important; white-space: nowrap !important }
+    .quote br, .quote img:not([class*="emo"]) { display: none !important }
+    </style>
 
-        <!-- 顶部品牌图片 -->
-        <tr>
-            <td align="center" style="padding:0px;">
-            <img src="https://local.liwanr.com:2525/website/image/comments/reply.png"
-                    width="560" alt="LIWANR"
-                    style="display:block;width:100%;max-width:560px;height:auto;border:0;">
+    <div style="margin:0; padding:0; background:#f5f5f5; font-family:-apple-system,'PingFang SC','Microsoft YaHei',Arial,sans-serif; color:#000000">
+    <div style="max-width:600px; margin:0 auto; padding-top:40px; background:#f5f5f5">
+
+        <!-- 顶部图片 -->
+        <img src="https://local.liwanr.com:2525/website/image/comments/reply.png" width="600" alt="LIWANR 新回复" style="display:block; width:100%; height:auto; border:0">
+
+        <div style="padding:24px 6% 40px">
+
+        <!-- 消息 -->
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed">
+            <tr>
+            <td width="78" valign="top">
+                <img src="${IMG}" width="64" height="64" alt="" style="display:block; width:64px; height:64px; border-radius:50%; background:#d9d9d9">
             </td>
-        </tr>
-
-        <!-- 通知标题 -->
-        <tr>
-            <td style="padding:10px 24px 30px;">
-            <div style="font-size:20px;font-weight:800;line-height:1.5;color:#111111;">
-                嘿！您在 ${SITE_NAME} 的博客中收到一条新回复，快去看看吧！
-            </div>
+            <td valign="top">
+                <div style="font-size:18px; line-height:24px; color:#777777; padding:2px 0 6px 10px">${PARENT_NICK}</div>
+                <div class="msg" style="display:inline-block; max-width:100%; box-sizing:border-box; text-align:left; vertical-align:top; background:#ffffff; border-radius:12px; padding:18px; font-size:17px; line-height:1.3; word-wrap:break-word; word-break:break-word">${COMMENT}</div>
+                <div class="quote" style="margin:12px 0 0 10px; border-left:4px solid #d9d9d9; padding-left:8px; font-size:14px; line-height:22px; height:22px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#777777">${PARENT_COMMENT}</div>
             </td>
-        </tr>
+            </tr>
+        </table>
 
-        <!-- 原评论：右侧 -->
-        <tr>
-            <td align="right" style="padding:15px 24px 25px;">
-            <div style="font-size:15px;color:#111111;margin-bottom:10px;text-align:right;">
-                ${PARENT_NICK}
-            </div>
-
-            <table cellpadding="0" cellspacing="0" border="0" style="margin-left:auto;width:auto;max-width:100%;">
-                <tr>
-                <td valign="top" align="right">
-                    <table cellpadding="0" cellspacing="0" border="0" width="auto" style="width:auto;max-width:100%;background:#eeeeee;border-radius:18px;">
-                    <tr>
-                        <td style="padding:16px 20px;font-size:15px;font-weight:600;line-height:1.7;color:#111111;word-break:break-word;overflow-wrap:anywhere;">
-                        ${PARENT_COMMENT}
-                        </td>
-                    </tr>
-                    </table>
-                </td>
-                <td width="12"></td>
-                <td width="52" valign="top">
-                    <img src="${PARENT_IMG}" width="48" height="48" alt="" style="display:block;width:48px;height:48px;border-radius:50%;">
-                </td>
-                </tr>
-            </table>
-            </td>
-        </tr>
-
-        <!-- 新回复：左侧 -->
-        <tr>
-            <td align="left" style="padding:15px 24px 25px;">
-            <div style="font-size:15px;color:#111111;margin-bottom:10px;">
-                ${NICK}
-            </div>
-
-            <table cellpadding="0" cellspacing="0" border="0" style="width:auto;max-width:100%;">
-                <tr>
-                <td width="52" valign="top">
-                    <img src="${IMG}" width="48" height="48" alt="" style="display:block;width:48px;height:48px;border-radius:50%;">
-                </td>
-                <td width="12"></td>
-                <td valign="top">
-                    <table cellpadding="0" cellspacing="0" border="0" width="auto" style="width:auto;max-width:100%;background:#eeeeee;border-radius:18px;">
-                    <tr>
-                        <td style="padding:16px 20px;font-size:15px;font-weight:600;line-height:1.7;color:#111111;word-break:break-word;overflow-wrap:anywhere;">
-                        ${COMMENT}
-                        </td>
-                    </tr>
-                    </table>
-                </td>
-                </tr>
-            </table>
-            </td>
-        </tr>
-
-        <!-- 跳转 -->
-        <tr>
-            <td align="center" style="padding:45px 20px 35px;">
-            <a href="${POST_URL}" style="font-size:23px;font-weight:800;color:#111111;text-decoration:none;">
-                真的假的？去看看！
-            </a>
-            </td>
-        </tr>
-
-        <!-- 分割线 -->
-        <tr>
-            <td style="padding:0 24px;">
-            <table width="100%" cellpadding="0" cellspacing="0" border="0">
-                <tr>
-                <td style="border-top:1px solid #888888;font-size:0;line-height:0;">&nbsp;</td>
-                </tr>
-            </table>
-            </td>
-        </tr>
+        <!-- 跳转链接 -->
+        <div style="text-align:center; margin:44px 0 40px">
+            <a href="${POST_URL}" style="font-size:22px; font-weight:900; color:#000000; text-decoration:none">真的假的？去看看！</a>
+        </div>
 
         <!-- 页脚 -->
-        <tr>
-            <td style="padding:14px 24px 35px;">
-            <table width="100%" cellpadding="0" cellspacing="0" border="0">
-                <tr>
-                <td align="left" style="font-size:13px;line-height:1.8;color:#111111;">
-                    系统邮件，请勿直接回复。<br>
-                    2026 © liWanr
-                </td>
-                <td align="right" valign="top" style="font-size:13px;">
-                    <a href="${SITE_URL}" style="color:#111111;text-decoration:none;">访问网站</a>
-                </td>
-                </tr>
+        <div style="border-top:1px solid #000000; padding-top:10px; font-size:11px; line-height:20px">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+            <tr>
+                <td style="font-size:11px">系统邮件，请勿直接回复。</td>
+                <td align="right" style="font-size:11px">2026 © liWanr &nbsp;|&nbsp; <a href="${SITE_URL}" style="color:#000000; text-decoration:none">http://liWanr.com</a></td>
+            </tr>
             </table>
-            </td>
-        </tr>
+        </div>
 
-        </table>
-    </td></tr>
-    </table>
+        </div>
+    </div>
+    </div>
     ```
 
 ## 新评论通知
@@ -140,95 +73,52 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
 ??? example "新评论通知"
 
     ```html
-    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ffffff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',Arial,sans-serif;color:#111111;">
-    <tr><td align="center">
-        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;">
+    <style>
+    .msg p { margin: 0 !important }
+    .msg ol, .msg ul { margin: 0 !important; padding-left: 1.6em !important }
+    .msg li { margin: 0 !important }
+    .msg img { max-width: 100% }
+    </style>
 
-        <!-- 顶部品牌图片 -->
-        <tr>
-            <td align="center" style="padding:35px 20px 20px;">
-            <img src="https://local.liwanr.com:2525/website/image/comments/message.png" 
-                    width="560" alt="LIWANR" 
-                    style="display:block;width:100%;max-width:560px;height:auto;border:0;">
+    <div style="margin:0; padding:0; background:#f5f5f5; font-family:-apple-system,'PingFang SC','Microsoft YaHei',Arial,sans-serif; color:#000000">
+    <div style="max-width:600px; margin:0 auto; padding-top:40px; background:#f5f5f5">
+
+        <!-- 顶部图片 -->
+        <img src="https://local.liwanr.com:2525/website/image/comments/message.png" width="600" alt="LIWANR 新消息" style="display:block; width:100%; height:auto; border:0">
+
+        <div style="padding:24px 6% 40px">
+
+        <!-- 消息 -->
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed">
+            <tr>
+            <td width="78" valign="top">
+                <img src="${IMG}" width="64" height="64" alt="" style="display:block; width:64px; height:64px; border-radius:50%; background:#d9d9d9">
             </td>
-        </tr>
-
-        <!-- 通知标题 -->
-        <tr>
-            <td style="padding:20px 24px 40px;">
-            <div style="font-size:25px;font-weight:800;line-height:1.5;color:#111111;">
-                您的博客中收到一条新消息，快去看看吧！
-            </div>
+            <td valign="top">
+                <div style="font-size:18px; line-height:24px; color:#777777; padding:2px 0 6px 10px">${NICK}</div>
+                <div class="msg" style="display:inline-block; max-width:100%; box-sizing:border-box; text-align:left; vertical-align:top; background:#ffffff; border-radius:12px; padding:18px; font-size:17px; line-height:1.3; word-wrap:break-word; word-break:break-word">${COMMENT}</div>
             </td>
-        </tr>
+            </tr>
+        </table>
 
-        <!-- 评论内容 -->
-        <tr>
-            <td align="left" style="padding:15px 24px 25px;">
-            <div style="font-size:16px;color:#111111;margin-bottom:12px;">
-                ${NICK}
-            </div>
-
-            <table cellpadding="0" cellspacing="0" border="0" style="width:auto;max-width:100%;">
-                <tr>
-                <td width="52" valign="top">
-                    <img src="${IMG}" width="48" height="48" alt="" style="display:block;width:48px;height:48px;border-radius:50%;">
-                </td>
-                <td width="12"></td>
-                <td valign="top">
-                    <table cellpadding="0" cellspacing="0" border="0" width="auto" style="width:auto;max-width:100%;background:#eeeeee;border-radius:18px;">
-                    <tr>
-                        <td style="padding:18px 22px;font-size:16px;font-weight:600;line-height:1.8;color:#111111;word-break:break-word;overflow-wrap:anywhere;">
-                        ${COMMENT}
-                        </td>
-                    </tr>
-                    </table>
-                </td>
-                </tr>
-            </table>
-            </td>
-        </tr>
-
-        <!-- 跳转 -->
-        <tr>
-            <td align="center" style="padding:55px 20px 25px;">
-            <a href="${POST_URL}" style="font-size:23px;font-weight:800;color:#111111;text-decoration:none;">
-                真的假的？去看看！
-            </a>
-            </td>
-        </tr>
-
-        <!-- 分割线 -->
-        <tr>
-            <td style="padding:0 24px;">
-            <table width="100%" cellpadding="0" cellspacing="0" border="0">
-                <tr>
-                <td style="border-top:1px solid #888888;font-size:0;line-height:0;">&nbsp;</td>
-                </tr>
-            </table>
-            </td>
-        </tr>
+        <!-- 跳转链接 -->
+        <div style="text-align:center; margin:44px 0 40px">
+            <a href="${POST_URL}" style="font-size:22px; font-weight:900; color:#000000; text-decoration:none">真的假的？去看看！</a>
+        </div>
 
         <!-- 页脚 -->
-        <tr>
-            <td style="padding:14px 24px 35px;">
-            <table width="100%" cellpadding="0" cellspacing="0" border="0">
-                <tr>
-                <td align="left" style="font-size:13px;line-height:1.8;color:#111111;">
-                    系统邮件，请勿直接回复。<br>
-                    2026 © liWanr
-                </td>
-                <td align="right" valign="top" style="font-size:13px;">
-                    <a href="${SITE_URL}" style="color:#111111;text-decoration:none;">访问网站</a>
-                </td>
-                </tr>
+        <div style="border-top:1px solid #000000; padding-top:10px; font-size:11px; line-height:20px">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+            <tr>
+                <td style="font-size:11px">系统邮件，请勿直接回复。</td>
+                <td align="right" style="font-size:11px">2026 © liWanr &nbsp;|&nbsp; <a href="${SITE_URL}" style="color:#000000; text-decoration:none">http://liWanr.com</a></td>
+            </tr>
             </table>
-            </td>
-        </tr>
+        </div>
 
-        </table>
-    </td></tr>
-    </table>
+        </div>
+    </div>
+    </div>
     ```
 
 ## 模板变量说明
