@@ -169,7 +169,7 @@ plugins:
       pretty_print: false
       stylesheet: ""
       length: 10
-      match_path: "essays/posts/*"
+      match_path: "^(essays/posts/|tech/.+/)"
   - blog:
       blog_dir: essays
       archive: true

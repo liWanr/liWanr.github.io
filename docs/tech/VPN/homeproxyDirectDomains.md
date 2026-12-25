@@ -3,6 +3,7 @@ icon: material/directions-fork
 title: HomeProxy 直连域名
 subtitle: OpenWrt 配置 HomeProxy 直连域名
 tags: [VPN]
+description: 记录 HomeProxy 直连域名规则不生效的问题及解决方法，介绍通过重启服务使规则生效的操作，并整理 Apple Music 常用直连域名列表，说明域名后缀匹配规则、输入格式及配置注意事项。
 ---
 
 ## 前言
