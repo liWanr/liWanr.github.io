@@ -23,23 +23,21 @@ title: 屌爆了的博客
 
 ///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
 
--   [**fuXes**](https://fuxes.cn/)
-    { title="人生如逆旅，你我皆行人" }
-
 -   [**莫比乌斯**](https://mobius.blog/)
     { title="写作, 一场自我悖驳的旅程" }
 
 -   [**碎言**](https://www.suiyan.cc/)
     { title="几时归去, 作个闲人。对一张琴, 一壶酒, 一溪云。" }
 
--   [**孤鬥**](https://d-d.design/)
-    { title="做自己, 不隨波逐流, 不妥協" }
+-   [**LQQ / 记录所见 思考未完**](https://lqq.ai/)
+    { title="关于设计、技术与长期主义的个人记录。" }
 
 -   [**白熊阿丸的小屋**](https://blog.bxaw.name/)
     { title="在这里可以看到一个真实的我，我会在这里书写我的一切" }
 
 -   [**太隐**](https://wangyurui.com/)
     { title="一个人的思想发育史就是他的阅读史" }
+
 ///
 
 ## 群*
@@ -118,25 +116,69 @@ title: 屌爆了的博客
 -   [巳忆笔记](https://lleft.cn/)
     { title="记住所有美好回忆" }
 
--   [且听书吟](https://yufan.me)
-    { title="诗与梦想的远方" }
-
--   [帧知拙见Framecode](https://framecode.top/)
-    { title="独立思考，明辨是非。" }
-
--   [HJZ的博客](https://blog.hjz0713.cn/)
-    { title="Never stop thinking!" }
-
 -   [荒野孤灯](https://www.80srz.com)
     { title="荒野中的一盏孤灯，照亮夜里依然前行的人们!" }
 
 -   [Ming Blog](https://mingblog.site/)
     { title="记录生活里 值得凝视的瞬间" }
 
+-   [孤鬥](https://d-d.design/)
+    { title="做自己, 不隨波逐流, 不妥協" }
+
 -   [目的地-Destination](https://chrison.cn)
     { title="前程似锦、未来可期、寻得良人、共赴白头，祝你也祝我。" }
 
 -   [kn007的个人博客](https://kn007.net/)
     { title="kn007的个人博客，抒发心情，折腾wordpress，偶尔的遐想，音乐骚人，喜欢小动物，爱护自然，西片迷，帮忙折腾" }
+
+-   [泯轲日记](https://k9b.cn/)
+    { title="这里记录的是泯轲生活上的一些生活日志" }
+
+-   [fuXes](https://fuxes.cn/)
+    { title="人生如逆旅，你我皆行人" }
+
+-   [HJZ的博客](https://blog.hjz0713.cn/)
+    { title="Never stop thinking!" }
+
+-   [帧知拙见Framecode](https://framecode.top/)
+    { title="独立思考，明辨是非。" }
+
+-   [且听书吟](https://yufan.me)
+    { title="诗与梦想的远方" }
+
+-  [伏枥之间](https://www.leehenry.top)
+    { title="何妨吟啸且徐行" }
+
+-  [Wcowin](https://wcowin.work/)
+    { title="知足且上进，温柔且坚定" }
+
+-  [胡涂说](https://hutusi.com/)
+    { title="「胡涂说」是一个充满好奇心的人记录学习与思考，探索技术与人文思想交汇的地方。" }
+
+-  [映屿](https://blog.verdant.ee/)
+
+-  [極客死亡計劃](https://www.geedea.pro/)
+    { title="" }
+
+-  [『 闪 界 』](https://flashj.cn/)
+    { title="鼠标炸弹的博客" }
+
+-  [初然忆](https://www.imcry.vip)
+    { title="不要担心太阳落下，因为它还会升起。" }
+
+-  [赫赫文王](https://kqh.me/)
+    { title="文史學子共同維護的小苗圃" }
+
+-  [1874’s Blog](https://blog.1874.cool)
+    { title="有粤语歌就不会有世界末日" }
+
+-  [维燕的数字花园](https://shenwy.com)
+    { title="BioIT 爱好者，沉淀生活，记录点滴。" }
+
+-  [Airing](https://ursb.me/)
+    { title="一名生活在新加坡的软件工程师，分享技术文章、阅读笔记、旅行摄影与日常生活。" }
+
+<!-- -  []()
+    { title="" } -->
 
 ///

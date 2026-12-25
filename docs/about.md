@@ -17,52 +17,6 @@ hide: [navigation, path]
 
 <figcaption align="center">Logo Design Guidelines / Logo 设计规范</figcaption>
 
-////html | div.grid
-
-///html | div
-
-**图标结构说明**
-
-- 图标比例采用 $n\times n$ 的正方形，实际图标比例 $S=\frac{5n}{8}$
-- 画布四周的留白 $M=\frac{n-S}{2}=\frac{3n}{16}$
-- 图标由三个宽高相同的矩形横向排列组成，第一个代表 `l`, 后两个组合在一起代表 `W`
-
-///
-
-///html | div
-
-**实际图标几何设计**
-
-- 图标各矩形高度 $H_i=\frac{5n}{8}$，各矩形宽度 $W_i=\frac{H_i}{4}=\frac{5n}{32}$
-- 各矩形间距 $G=\frac{S}{8}=\frac{5n}{64}$
-- 第二个矩形右下角、第三个矩形左下角取椭圆四分之一弧作圆角，椭圆水平半轴 $R_x=\frac{5n}{32}$，垂直半轴 $R_y=\frac{3R_x}{2}=\frac{15n}{64}$
-
-///
-
-///html | div
-
-**海报结构说明**
-
-- 海报构图根据实际图标尺寸设计，最终采用 $W_p\times{n}$ 的横向构图
-- 海报宽度 $W_p=2M+3S+2G=\frac{3S}{5}+3S+\frac{S}{4}=\frac{77S}{20}$
-- 海报内部左侧为图标，右侧为 Slogan 文本， 字体为 [MiSans](https://hyperos.mi.com/font)
-- Slogan 分为 `EVERY NOBODY IS` / `SOMEBODY` 两行，行间距 $125\%$
-
-///
-
-///html | div
-
-**海报与全尺寸图标几何设计**
-
-- 海报内容四周留白 $M=\frac{3S}{10}$，图标与文本框的间距 $G=\frac{S}{8}$
-- 文本框宽度 $W_t=2S+G=\frac{17S}{8}$，高度为 $H_i=\frac{5n}{8}$
-- 第一行字号 $F_1=\frac{G}{2}=\frac{S}{16}$，第二行字号 $F_2=\frac{S}{8}$
-- 全尺寸图标无留白，即全尺寸实际比例也为 $n\times n$ 的正方形构图
-
-///
-
-////
-
 ////html | div.grid[style='grid-template-columns: repeat(auto-fit, minmax(min(100%, 5rem), 1fr));']
 
 ///html | span[style='grid-column: span 1;' align="center"]
@@ -90,6 +44,40 @@ hide: [navigation, path]
 ///
 
 ////
+
+///tab | **图标结构说明**
+
+- 图标比例采用 $n\times n$ 的正方形，实际图标比例 $S=\frac{5n}{8}$
+- 画布四周的留白 $M=\frac{n-S}{2}=\frac{3n}{16}$
+- 图标由三个宽高相同的矩形横向排列组成，第一个代表 `l`, 后两个组合在一起代表 `W`
+
+///
+
+///tab | **实际图标几何设计**
+
+- 图标各矩形高度 $H_i=\frac{5n}{8}$，各矩形宽度 $W_i=\frac{H_i}{4}=\frac{5n}{32}$
+- 各矩形间距 $G=\frac{S}{8}=\frac{5n}{64}$
+- 第二个矩形右下角、第三个矩形左下角取椭圆四分之一弧作圆角，椭圆水平半轴 $R_x=\frac{5n}{32}$，垂直半轴 $R_y=\frac{3R_x}{2}=\frac{15n}{64}$
+
+///
+
+///tab | **海报结构说明**
+
+- 海报构图根据实际图标尺寸设计，最终采用 $W_p\times{n}$ 的横向构图
+- 海报宽度 $W_p=2M+3S+2G=\frac{3S}{5}+3S+\frac{S}{4}=\frac{77S}{20}$
+- 海报内部左侧为图标，右侧为 Slogan 文本， 字体为 [MiSans](https://hyperos.mi.com/font)
+- Slogan 分为 `EVERY NOBODY IS` / `SOMEBODY` 两行，行间距 $125\%$
+
+///
+
+///tab | **海报与全尺寸图标几何设计**
+
+- 海报内容四周留白 $M=\frac{3S}{10}$，图标与文本框的间距 $G=\frac{S}{8}$
+- 文本框宽度 $W_t=2S+G=\frac{17S}{8}$，高度为 $H_i=\frac{5n}{8}$
+- 第一行字号 $F_1=\frac{G}{2}=\frac{S}{16}$，第二行字号 $F_2=\frac{S}{8}$
+- 全尺寸图标无留白，即全尺寸实际比例也为 $n\times n$ 的正方形构图
+
+///
 
 :lucide-lightbulb: 更多：[SVG](/assets/images/about/logo.svg) / [头像 2048×2048 PNG](/assets/images/about/2048×2048.png) / [实验性头像 2048×2048 PNG](/assets/images/about/experimental-2048×2048.png) / 接受邮件定制尺寸及格式
 

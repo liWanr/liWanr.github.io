@@ -334,12 +334,12 @@ a.mdx-announcement__message {
 #tcomment .twikoo .tk-input--small .tk-input-group__append,
 #tcomment .twikoo .tk-input--small .tk-input__inner,
 #tcomment .twikoo .tk-input__inner {
-    font-size: 0.75rem !important;
+    font-size: 0.6rem !important;
 }
 
 .tk-owo-emotion {
-    width: 24px !important;
-    height: 24px !important;
+    width: 1.25em !important;
+    height: 1.25em !important;
     object-fit: contain;
     vertical-align: middle;
 }
