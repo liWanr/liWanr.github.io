@@ -116,7 +116,7 @@ hide: [navigation, path]
 -   :lucide-type-outline: **其他**
 
     - 常规文字采用 [小米字体](https://hyperos.mi.com/font)，等宽文字采用 [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
-    - 评论区使用 [Vercel](https://vercel.com/) 服务器部署的 [Twikoo](https://twikoo.js.org/) 系统
+    - 评论功能使用 [Vercel](https://vercel.com/) 服务器部署的 [Twikoo](https://twikoo.js.org/) 系统
     - 订阅及评论提交使用 [Cloudflare](https://cloudflare.com/) 进行 Robot 验证
 
 ///
