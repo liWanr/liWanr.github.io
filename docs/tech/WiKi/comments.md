@@ -16,55 +16,119 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
 ??? example "新回复通知"
 
     ```html
+    <!DOCTYPE html>
+    <html lang="zh-CN">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>新回复通知</title>
     <style>
-    .msg p { margin: 0 !important }
-    .msg ol, .msg ul { margin: 0 !important; padding-left: 1.6em !important }
-    .msg li { margin: 0 !important }
-    .msg img { max-width: 100% }
-    .quote * { display: inline !important; margin: 0 !important; padding: 0 !important; font-size: 14px !important; white-space: nowrap !important }
-    .quote br, .quote img:not([class*="emo"]) { display: none !important }
+    :root { color-scheme: light dark; supported-color-schemes: light dark;
+        --bg:#ffffff; --text:#000000; --box:#ededed; --muted:#808080; --footer:#555555; --bar:#d9d9d9; --line:#000000; --ht:#000000; --hb:#000000; --hb-o:0.1; --ft:#000000; --ft-o:0.25; }
+    .ht { fill:var(--ht); }
+    .hb { fill:var(--hb); fill-opacity:var(--hb-o); }
+    .ft { fill:var(--ft); fill-opacity:var(--ft-o); }
+    body { margin:0; padding:0; background:#ffffff; background:var(--bg,#ffffff); }
+    img { border:0; display:block; }
+    /* 评论里的图片、表情包：和文字等大，1:1 */
+    .content img, .quote img { display:inline-block !important; width:1em !important; height:1em !important; margin:0 2px !important; vertical-align:-0.15em; object-fit:contain; }
+    .content p, .content ol, .content ul { margin:0; }
+    .content ol, .content ul { padding-left:1.6em; }
+    .quote p { display:inline; margin:0; }
+    @media only screen and (max-width:480px) {
+        .pad { padding-left:20px !important; padding-right:20px !important; }
+        .text { font-size:17px !important; }
+    }
+    @media (prefers-color-scheme: dark) {
+        :root { --bg:#121212; --text:#eeeeee; --box:#242424; --muted:#a0a0a0; --footer:#a0a0a0; --bar:#444444; --line:#555555; --ht:#ffffff; --hb:#ffffff; --hb-o:0.18; --ft:#ffffff; --ft-o:0.35; }
+        .light-img { display:none !important; }
+        .dark-img { display:inline-block !important; max-height:none !important; }
+    }
+    /* Outlook.com / Outlook App */
+    [data-ogsb] .bg { background:#121212 !important; }
+    [data-ogsc] .main, [data-ogsc] .link { color:#eeeeee !important; }
+    [data-ogsb] .box { background:#242424 !important; }
+    [data-ogsc] .muted { color:#a0a0a0 !important; }
+    [data-ogsc] .ht { fill:#ffffff !important; }
+    [data-ogsc] .hb { fill:#ffffff !important; fill-opacity:0.18 !important; }
+    [data-ogsc] .ft { fill:#ffffff !important; fill-opacity:0.35 !important; }
+    [data-ogsc] .light-img { display:none !important; }
+    [data-ogsc] .dark-img { display:inline-block !important; max-height:none !important; }
+    .content, .quote { max-width:100%; overflow-wrap:anywhere; }
+    .content pre, .content code { white-space:pre-wrap; word-break:break-all; }
     </style>
+    </head>
+    <body class="bg">
+    <table class="bg" style="background:#ffffff;background:var(--bg,#ffffff);" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff">
+    <tr><td align="center">
+    <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+    <table class="main" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;width:100%;max-width:600px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#000000;color:var(--text,#000000);text-align:left;">
 
-    <div style="margin:0; padding:0; background:#ffffff; font-family:-apple-system,'PingFang SC','Microsoft YaHei',Arial,sans-serif; color:#000000">
-    <div style="max-width:600px; margin:0 auto; padding-top:40px; background:#ffffff">
+    <!-- 顶部 LIWANR 新回复：替换 src -->
+    <tr><td align="center" style="padding:70px 0 64px;">
+        <img class="light-img" src="https://liwanr.com/assets/images/email/header-light.png" width="92" height="92" alt="LIWANR 新回复" style="display:inline-block;"><!--[if !mso]><!--><img class="dark-img" src="https://liwanr.com/assets/images/email/header-dark.png" width="92" height="92" alt="LIWANR 新回复" style="display:none;max-height:0;"><!--<![endif]-->
+    </td></tr>
 
-        <!-- 顶部图片 -->
-        <img src="https://local.liwanr.com:2525/website/image/comments/reply.png" width="600" alt="LIWANR 新回复" style="display:block; width:100%; height:auto; border:0">
+    <!-- 称呼与说明 -->
+    <tr><td class="pad text" style="padding:0 44px;font-size:21px;line-height:2;word-break:break-word;">
+        <div>${PARENT_NICK}:</div>
+        <div style="text-indent:2em;">您在 ${SITE_NAME} 的文章《${POST_TITLE}》中的评论收到了一条新回复。</div>
+    </td></tr>
 
-        <div style="padding:24px 6% 40px">
-
-        <!-- 消息 -->
-        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed">
-            <tr>
-            <td width="78" valign="top">
-                <img src="${IMG}" width="64" height="64" alt="" style="display:block; width:64px; height:64px; border-radius:50%; background:#d9d9d9">
+    <!-- 回复人 -->
+    <tr><td class="pad" style="padding:56px 44px 24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td width="72" valign="middle">
+            <img src="${IMG}" width="72" height="72" alt="头像" style="width:72px;height:72px;border-radius:50%;background:#d9d9d9;background:var(--bar,#d9d9d9);font-size:12px;">
             </td>
-            <td valign="top">
-                <div style="font-size:18px; line-height:24px; color:#777777; padding:2px 0 6px 10px">${PARENT_NICK}</div>
-                <div class="msg" style="display:inline-block; max-width:100%; box-sizing:border-box; text-align:left; vertical-align:top; background:#f5f5f5; border-radius:12px; padding:18px; font-size:17px; line-height:1.3; word-wrap:break-word; word-break:break-word">${COMMENT}</div>
-                <div class="quote" style="margin:12px 0 0 10px; border-left:4px solid #d9d9d9; padding-left:8px; font-size:14px; line-height:22px; height:22px; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; color:#777777">${PARENT_COMMENT}</div>
+            <td valign="middle" style="padding-left:14px;">
+            <div style="font-size:22px;line-height:1.4;">${NICK}</div>
+            <div class="muted" style="font-size:15px;line-height:1.6;color:#808080;color:var(--muted,#808080);padding-top:4px;">${REPLY_TIME}</div>
             </td>
-            </tr>
+        </tr>
         </table>
+    </td></tr>
 
-        <!-- 跳转链接 -->
-        <div style="text-align:center; margin:44px 0 40px">
-            <a href="${POST_URL}" style="font-size:22px; font-weight:900; color:#000000; text-decoration:none">真的假的？去看看！</a>
-        </div>
+    <!-- 新回复内容 -->
+    <tr><td class="pad" style="padding:0 44px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td class="content text box" bgcolor="#ededed" style="background:#ededed;background:var(--box,#ededed);border-radius:14px;padding:18px 30px;font-size:21px;line-height:1.3;word-break:break-all;">
+            ${COMMENT}
+        </td></tr>
+        </table>
+    </td></tr>
 
-        <!-- 页脚 -->
-        <div style="border-top:1px solid #000000; padding-top:10px; font-size:11px; line-height:20px">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-            <tr>
-                <td style="font-size:11px">系统邮件，请勿直接回复。</td>
-                <td align="right" style="font-size:11px">2026 © liWanr &nbsp;|&nbsp; <a href="${SITE_URL}" style="color:#000000; text-decoration:none">http://liWanr.com</a></td>
-            </tr>
-            </table>
-        </div>
+    <!-- 被回复的原评论 -->
+    <tr><td class="pad" style="padding:11px 44px 0;">
+        <blockquote class="quote text muted" style="margin:0 0 0 16px;padding:0 0 0 14px;border-left:5px solid #d9d9d9;border-left:5px solid var(--bar,#d9d9d9);font-size:21px;line-height:28px;color:#808080;color:var(--muted,#808080);word-break:break-all;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;max-height:56px;">${PARENT_COMMENT}</blockquote>
+    </td></tr>
 
+    <!-- 按钮文字 -->
+    <tr><td align="center" style="padding:54px 20px 40px;">
+        <a class="link" href="${POST_URL}" target="_blank" style="display:inline-block;padding:6px 12px;font-size:30px;font-weight:900;color:#000000;color:var(--text,#000000);text-decoration:none;">真的假的？去看看！</a>
+    </td></tr>
+
+    <!-- 底部 -->
+    <tr><td class="pad" style="padding:0 44px 60px;">
+        <div class="line muted" style="border-top:1px solid #000000;border-top:1px solid var(--line,#000000);padding:12px 0 0 12px;font-size:11px;line-height:22px;color:#555555;color:var(--footer,#555555);">
+        这封电子邮件用于 ${PARENT_NICK}<br>
+        <a class="muted" href="https://liwanr.com/about/privacyNotice/" target="_blank" style="color:#555555;color:var(--footer,#555555);text-decoration:none;">隐私声明</a> | © 2026 liWanr.
         </div>
-    </div>
-    </div>
+        <!-- 左下角图标 + liWanr：替换 src -->
+        <div style="padding:10px 0 0 12px;">
+        <img class="light-img" src="https://liwanr.com/assets/images/email/footer-light.png" width="86" height="22" alt="liWanr" style="display:block;"><!--[if !mso]><!--><img class="dark-img" src="https://liwanr.com/assets/images/email/footer-dark.png" width="86" height="22" alt="liWanr" style="display:none;max-height:0;"><!--<![endif]-->
+        </div>
+    </td></tr>
+
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+    </td></tr>
+    </table>
+    </body>
+    </html>
     ```
 
 ## 新评论通知
@@ -74,52 +138,113 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
 ??? example "新评论通知"
 
     ```html
+    <!DOCTYPE html>
+    <html lang="zh-CN">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="supported-color-schemes" content="light dark">
+    <title>新消息通知</title>
     <style>
-    .msg p { margin: 0 !important }
-    .msg ol, .msg ul { margin: 0 !important; padding-left: 1.6em !important }
-    .msg li { margin: 0 !important }
-    .msg img { max-width: 100% }
+    :root { color-scheme: light dark; supported-color-schemes: light dark;
+        --bg:#ffffff; --text:#000000; --box:#ededed; --muted:#808080; --footer:#555555; --bar:#d9d9d9; --line:#000000; --ht:#000000; --hb:#000000; --hb-o:0.1; --ft:#000000; --ft-o:0.25; }
+    .ht { fill:var(--ht); }
+    .hb { fill:var(--hb); fill-opacity:var(--hb-o); }
+    .ft { fill:var(--ft); fill-opacity:var(--ft-o); }
+    body { margin:0; padding:0; background:#ffffff; background:var(--bg,#ffffff); }
+    img { border:0; display:block; }
+    /* 评论里的图片、表情包：和文字等大，1:1 */
+    .content img, .quote img { display:inline-block !important; width:1em !important; height:1em !important; margin:0 2px !important; vertical-align:-0.15em; object-fit:contain; }
+    .content p, .content ol, .content ul { margin:0; }
+    .content ol, .content ul { padding-left:1.6em; }
+    .quote p { display:inline; margin:0; }
+    @media only screen and (max-width:480px) {
+        .pad { padding-left:20px !important; padding-right:20px !important; }
+        .text { font-size:17px !important; }
+    }
+    @media (prefers-color-scheme: dark) {
+        :root { --bg:#121212; --text:#eeeeee; --box:#242424; --muted:#a0a0a0; --footer:#a0a0a0; --bar:#444444; --line:#555555; --ht:#ffffff; --hb:#ffffff; --hb-o:0.18; --ft:#ffffff; --ft-o:0.35; }
+        .light-img { display:none !important; }
+        .dark-img { display:inline-block !important; max-height:none !important; }
+    }
+    /* Outlook.com / Outlook App */
+    [data-ogsb] .bg { background:#121212 !important; }
+    [data-ogsc] .main, [data-ogsc] .link { color:#eeeeee !important; }
+    [data-ogsb] .box { background:#242424 !important; }
+    [data-ogsc] .muted { color:#a0a0a0 !important; }
+    [data-ogsc] .ht { fill:#ffffff !important; }
+    [data-ogsc] .hb { fill:#ffffff !important; fill-opacity:0.18 !important; }
+    [data-ogsc] .ft { fill:#ffffff !important; fill-opacity:0.35 !important; }
+    [data-ogsc] .light-img { display:none !important; }
+    [data-ogsc] .dark-img { display:inline-block !important; max-height:none !important; }
+    .content, .quote { max-width:100%; overflow-wrap:anywhere; }
+    .content pre, .content code { white-space:pre-wrap; word-break:break-all; }
     </style>
+    </head>
+    <body class="bg">
+    <table class="bg" style="background:#ffffff;background:var(--bg,#ffffff);" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff">
+    <tr><td align="center">
+    <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+    <table class="main" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;width:100%;max-width:600px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#000000;color:var(--text,#000000);text-align:left;">
 
-    <div style="margin:0; padding:0; background:#ffffff; font-family:-apple-system,'PingFang SC','Microsoft YaHei',Arial,sans-serif; color:#000000">
-    <div style="max-width:600px; margin:0 auto; padding-top:40px; background:#ffffff">
+    <!-- 顶部 LIWANR 新消息：替换 src -->
+    <tr><td align="center" style="padding:70px 0 64px;">
+        <img class="light-img" src="https://liwanr.com/assets/images/email/message-light.png" width="92" height="92" alt="LIWANR 新消息" style="display:inline-block;"><!--[if !mso]><!--><img class="dark-img" src="https://liwanr.com/assets/images/email/message-dark.png" width="92" height="92" alt="LIWANR 新消息" style="display:none;max-height:0;"><!--<![endif]-->
+    </td></tr>
 
-        <!-- 顶部图片 -->
-        <img src="https://local.liwanr.com:2525/website/image/comments/message.png" width="600" alt="LIWANR 新消息" style="display:block; width:100%; height:auto; border:0">
+    <!-- 称呼与说明 -->
+    <tr><td class="pad text" style="padding:0 44px;font-size:21px;line-height:2;word-break:break-word;">
+        <div>陛下:</div>
+        <div style="text-indent:2em;">您的文章《${POST_TITLE}》收到一条新的评论。</div>
+    </td></tr>
 
-        <div style="padding:24px 6% 40px">
-
-        <!-- 消息 -->
-        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="table-layout:fixed">
-            <tr>
-            <td width="78" valign="top">
-                <img src="${IMG}" width="64" height="64" alt="" style="display:block; width:64px; height:64px; border-radius:50%; background:#d9d9d9">
+    <!-- 发送人 -->
+    <tr><td class="pad" style="padding:56px 44px 24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+            <td width="72" valign="middle">
+            <img src="${IMG}" width="72" height="72" alt="头像" style="width:72px;height:72px;border-radius:50%;background:#d9d9d9;background:var(--bar,#d9d9d9);font-size:12px;">
             </td>
-            <td valign="top">
-                <div style="font-size:18px; line-height:24px; color:#777777; padding:2px 0 6px 10px">${NICK}</div>
-                <div class="msg" style="display:inline-block; max-width:100%; box-sizing:border-box; text-align:left; vertical-align:top; background:#f5f5f5; border-radius:12px; padding:18px; font-size:17px; line-height:1.3; word-wrap:break-word; word-break:break-word">${COMMENT}</div>
+            <td valign="middle" style="padding-left:14px;">
+            <div style="font-size:22px;line-height:1.4;">${NICK}</div>
+            <div class="muted" style="font-size:15px;line-height:1.6;color:#808080;color:var(--muted,#808080);padding-top:4px;">${COMMENT_TIME}</div>
             </td>
-            </tr>
+        </tr>
         </table>
+    </td></tr>
 
-        <!-- 跳转链接 -->
-        <div style="text-align:center; margin:44px 0 40px">
-            <a href="${POST_URL}" style="font-size:22px; font-weight:900; color:#000000; text-decoration:none">真的假的？去看看！</a>
-        </div>
+    <!-- 内容 -->
+    <tr><td class="pad" style="padding:0 44px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr><td class="content text box" bgcolor="#ededed" style="background:#ededed;background:var(--box,#ededed);border-radius:14px;padding:18px 30px;font-size:21px;line-height:1.3;word-break:break-all;">
+            ${COMMENT}
+        </td></tr>
+        </table>
+    </td></tr>
 
-        <!-- 页脚 -->
-        <div style="border-top:1px solid #000000; padding-top:10px; font-size:11px; line-height:20px">
-            <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
-            <tr>
-                <td style="font-size:11px">系统邮件，请勿直接回复。</td>
-                <td align="right" style="font-size:11px">2026 © liWanr &nbsp;|&nbsp; <a href="${SITE_URL}" style="color:#000000; text-decoration:none">http://liWanr.com</a></td>
-            </tr>
-            </table>
-        </div>
+    <!-- 按钮文字 -->
+    <tr><td align="center" style="padding:54px 20px 40px;">
+        <a class="link" href="${POST_URL}" target="_blank" style="display:inline-block;padding:6px 12px;font-size:30px;font-weight:900;color:#000000;color:var(--text,#000000);text-decoration:none;">真的假的？去看看！</a>
+    </td></tr>
 
+    <!-- 底部 -->
+    <tr><td class="pad" style="padding:0 44px 60px;">
+        <div class="line muted" style="border-top:1px solid #000000;border-top:1px solid var(--line,#000000);padding:12px 0 0 12px;font-size:11px;line-height:22px;color:#555555;color:var(--footer,#555555);">
+        <a class="muted" href="https://liwanr.com/about/privacyNotice/" target="_blank" style="color:#555555;color:var(--footer,#555555);text-decoration:none;">隐私声明</a> | © 2026 liWanr.
         </div>
-    </div>
-    </div>
+        <!-- 左下角图标 + liWanr：替换 src -->
+        <div style="padding:10px 0 0 12px;">
+        <img class="light-img" src="https://liwanr.com/assets/images/email/footer-light.png" width="86" height="22" alt="liWanr" style="display:block;"><!--[if !mso]><!--><img class="dark-img" src="https://liwanr.com/assets/images/email/footer-dark.png" width="86" height="22" alt="liWanr" style="display:none;max-height:0;"><!--<![endif]-->
+        </div>
+    </td></tr>
+
+    </table>
+    <!--[if mso]></td></tr></table><![endif]-->
+    </td></tr>
+    </table>
+    </body>
+    </html>
     ```
 
 ## 模板变量说明
