@@ -114,7 +114,7 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
     <!-- 底部 -->
     <tr><td class="pad" style="padding:0 44px 60px;">
         <div class="line muted" style="border-top:1px solid #000000;border-top:1px solid var(--line,#000000);padding:12px 0 0 12px;font-size:11px;line-height:22px;color:#555555;color:var(--footer,#555555);">
-        这封电子邮件用于 ${PARENT_NICK}<br>
+        这封电子邮件用于 ${PARENT_NICK}，请勿回复。<br>
         <a class="muted" href="https://liwanr.com/about/privacyNotice/" target="_blank" style="color:#555555;color:var(--footer,#555555);text-decoration:none;">隐私声明</a> | © 2026 liWanr.
         </div>
         <!-- 左下角图标 + liWanr：替换 src -->
@@ -145,7 +145,7 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
     <meta name="supported-color-schemes" content="light dark">
-    <title>新消息通知</title>
+    <title>新回复通知</title>
     <style>
     :root { color-scheme: light dark; supported-color-schemes: light dark;
         --bg:#ffffff; --text:#000000; --box:#ededed; --muted:#808080; --footer:#555555; --bar:#d9d9d9; --line:#000000; --ht:#000000; --hb:#000000; --hb-o:0.1; --ft:#000000; --ft-o:0.25; }
@@ -188,18 +188,18 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
     <!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
     <table class="main" role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;width:100%;max-width:600px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',Arial,sans-serif;color:#000000;color:var(--text,#000000);text-align:left;">
 
-    <!-- 顶部 LIWANR 新消息：替换 src -->
+    <!-- 顶部 LIWANR 新回复：替换 src -->
     <tr><td align="center" style="padding:70px 0 64px;">
-        <img class="light-img" src="https://liwanr.com/assets/images/email/message-light.png" width="92" height="92" alt="LIWANR 新消息" style="display:inline-block;"><!--[if !mso]><!--><img class="dark-img" src="https://liwanr.com/assets/images/email/message-dark.png" width="92" height="92" alt="LIWANR 新消息" style="display:none;max-height:0;"><!--<![endif]-->
+        <img class="light-img" src="https://liwanr.com/assets/images/email/header-light.png" width="92" height="92" alt="LIWANR 新回复" style="display:inline-block;"><!--[if !mso]><!--><img class="dark-img" src="https://liwanr.com/assets/images/email/header-dark.png" width="92" height="92" alt="LIWANR 新回复" style="display:none;max-height:0;"><!--<![endif]-->
     </td></tr>
 
     <!-- 称呼与说明 -->
     <tr><td class="pad text" style="padding:0 44px;font-size:21px;line-height:2;word-break:break-word;">
-        <div>陛下:</div>
-        <div style="text-indent:2em;">您的文章《${POST_TITLE}》收到一条新的评论。</div>
+        <div>大哥</div>
+        <div style="text-indent:2em;">您《${POST_TITLE}》收到了一条新评论，不去看看吗？</div>
     </td></tr>
 
-    <!-- 发送人 -->
+    <!-- 回复人 -->
     <tr><td class="pad" style="padding:56px 44px 24px;">
         <table role="presentation" cellpadding="0" cellspacing="0" border="0">
         <tr>
@@ -214,7 +214,7 @@ Twikoo 支持自定义 HTML 邮件模板，可以通过修改模板代码，自�
         </table>
     </td></tr>
 
-    <!-- 内容 -->
+    <!-- 新回复内容 -->
     <tr><td class="pad" style="padding:0 44px;">
         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
         <tr><td class="content text box" bgcolor="#ededed" style="background:#ededed;background:var(--box,#ededed);border-radius:14px;padding:18px 30px;font-size:21px;line-height:1.3;word-break:break-all;">
