@@ -58,6 +58,7 @@ title: 屌爆了的博客
 -   **OtherClubs**
 
     [可能吧](https://kenengba.com/){ title="Power by Jason Ng" } |
+    [日志列表RSS阅读器](https://logr.cn/){ title="Power by 全局变量" } |
     [聚合阅读](https://lilog.cn/is/){ title="Power by Lilog" } |
     [博客汇](https://bkh.jyblog.com/){ title="Power by 倦意" } 
 
@@ -165,6 +166,8 @@ title: 屌爆了的博客
 
 -   [Airing](https://ursb.me/)
     { title="一名生活在新加坡的软件工程师，分享技术文章、阅读笔记、旅行摄影与日常生活。" }
+
+-   [全局变量](https://ilogs.cn/)
 
 <!-- -  []()
     { title="" } -->
