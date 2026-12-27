@@ -122,7 +122,7 @@ title: 屌爆了的博客
 -   [泯轲日记](https://k9b.cn/)
     { title="这里记录的是泯轲生活上的一些生活日志" }
 
--  [初然忆](https://www.imcry.vip)
+-   [初然忆](https://www.imcry.vip)
     { title="不要担心太阳落下，因为它还会升起。" }
 
 -   [CaoY](http://caoyan.online)
@@ -131,7 +131,7 @@ title: 屌爆了的博客
 -   [kn007的个人博客](https://kn007.net/)
     { title="kn007的个人博客，抒发心情，折腾wordpress，偶尔的遐想，音乐骚人，喜欢小动物，爱护自然，西片迷，帮忙折腾" }
 
--  [映屿](https://blog.verdant.ee/)
+-   [映屿](https://blog.verdant.ee/)
 
 -   [HJZ的博客](https://blog.hjz0713.cn/)
     { title="Never stop thinking!" }
