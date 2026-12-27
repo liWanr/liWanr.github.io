@@ -338,8 +338,11 @@ a.mdx-announcement__message {
 }
 
 .tk-owo-emotion {
-    width: 1.25em !important;
-    height: 1.25em !important;
+    margin-bottom: 0.35em;
+    width: 1.5em !important;
+    height: 1.5em !important;
     object-fit: contain;
     vertical-align: middle;
 }
+
+.twikoo .tk-comments-title { font-size: 0.75rem !important; }
