@@ -35,9 +35,6 @@ title: 屌爆了的博客
 -   [**白熊阿丸的小屋**](https://blog.bxaw.name/)
     { title="在这里可以看到一个真实的我，我会在这里书写我的一切" }
 
--   [**太隐**](https://wangyurui.com/)
-    { title="一个人的思想发育史就是他的阅读史" }
-
 ///
 
 ## 群*
@@ -77,7 +74,7 @@ title: 屌爆了的博客
 -   [DAI X.L.](https://dxlcq.cn/)
     { title="骄骄是骄傲的骄"}
 
--   [Jason](https://i.lilog.cn/)
+-   [Jason](https://lilog.cn/)
     { title="我退网了" }
 
 -   [拥抱日出的小屋](https://blog.byside.top/)
@@ -132,6 +129,9 @@ title: 屌爆了的博客
     { title="kn007的个人博客，抒发心情，折腾wordpress，偶尔的遐想，音乐骚人，喜欢小动物，爱护自然，西片迷，帮忙折腾" }
 
 -   [映屿](https://blog.verdant.ee/)
+
+-   [太隐](https://wangyurui.com/)
+    { title="一个人的思想发育史就是他的阅读史" }
 
 -   [HJZ的博客](https://blog.hjz0713.cn/)
     { title="Never stop thinking!" }
