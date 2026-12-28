@@ -233,13 +233,13 @@ nav:
   - TECH.:
     - tech/index.md
     - WiKi:
+      - tech/WiKi/comments.md
       - tech/WiKi/githubBadge.md
       - tech/WiKi/windowsShortcut.md
       - tech/WiKi/zensicalProTips.md
       - tech/WiKi/dnsExplain.md
       - tech/WiKi/dualBootTimeSync.md
       - tech/WiKi/executionBreakdown.md
-      - tech/WiKi/comments.md
     - VPN:
       - tech/VPN/bleachWrt.md
       - tech/VPN/immortalWrt.md
