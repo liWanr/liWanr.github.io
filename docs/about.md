@@ -109,55 +109,18 @@ hide: [navigation, path]
 
 ///
 
-## :lucide-history: 历程轨迹
+## :lucide-history: 前世今生
 
-///tab | **2026年初**
-
-- 框架使用[**Zensical**](https://zensical.org/)，本地服务器部署 + [GitHub Pages](https://liwanr.github.io/) + [Vercel](https://vercel.com/) + [Netlify](https://netlify.com/)
-- 域名更为**liWanr.com**，网站更名**liWanr**
-- 迁移并整理之数据，继续写技术内容和经验分享
-- 2026/03/22，基于 [giscus](https://giscus.app/) 增加评论功能，次日发表第一篇文
-- 2026/07/06，增加订阅功能并移除 Netlify 部署
-- 2026/12/21，古法手搓全新的网站 Logo，发布图标设计说明
-- 2026/12/25，将评论系统改为 [Twikoo](https://twikoo.js.org/) 并增加相关功能
-
-///
-
-///tab | **2024年底**
-
-- 框架使用[**Material for MkDocs**](https://squidfunk.github.io/mkdocs-material/)，本地服务器部署 + [GitHub Pages](https://liwanr.github.io/mkdocs/)
-- 域名未做更改，但中期将网站更名为**Easton**
-- 迁移并整理之前的数据，开始大量记录技术内容
-- 用[**Ngxin**](https://nginx.org/)部署静态文件服务
-- 后期个人原因较少写笔记，但一直热衷于修改样式
-
-///
-
-///tab | **2024年中**
-
-- 框架使用[**Poetize**](https://poetize.cn/)(现在被开发者卖了)，在阿里云上部署
-- 域名更新为**liiiiy.cn**，后期网站更名**Yearn**
-- 少量记录技术经验，主要更新网站书签
-- 框架愈发臃肿，感觉偏离博客初衷，就放弃这个框架了，数据保留
-
-///
-
-///tab | **2023年初**
-
-- 框架使用[**Halo**](https://www.halo.run/)，主题使用过[Hao](https://www.halo.run/store/apps/app-MgZJX)、[PIX](https://www.halo.run/store/apps/app-TUSTB)，在腾讯云和阿里云均有部署使用
-- 域名依旧是**liy666.cn**，网站依旧为**LiY**
-- 主要用于记录个人学习经验笔记
-- 服务器过期没续费，数据全部丢失，主要是也没有多少东西
-
-///
-
-///tab | **2021年初**
-
-- 框架使用[**Notion**](https://www.notion.com/)，未使用服务器，使用的是官方云存档，有会员
-- 域名使用**liy666.cn**，网站取名为**LiY**
-- 主要用于记录比赛笔记与经验
-- 后续会员过期不给看笔记，跟客服沟通妄想导出，但客服不通人性，遂注销账号，属于是一怒之下怒了一下，数据全部丢失
-
+///html | div[style="font-feature-settings: 'ss09' on, 'tnum' on;"]
+- 2026/12/25，将评论系统改为 [**Twikoo**](https://twikoo.js.org/) 并增加相关功能。
+- 2026/12/21，古法手搓全新 Logo，发布图标设计说明。
+- 2026/03/22，基于 [giscus](https://giscus.app/) 增加评论功能。
+- 2026/01/27，域名更为 **liWanr.com**，网站更名 **liWanr**，框架更换为 [**Zensical**](https://zensical.org/)，主站点部署于 [**Vercel**](https://vercel.com/)。
+- 2025/06/11，使用 [**Nginx**](https://nginx.org/) 部署静态文件目录服务，支持目录浏览、HTTP Basic Authentication 及缓存控制。
+- 2025/02/21，网站更名为 E\*\*\*n，框架使用 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)，主站点部署于家用服务器。
+- 2024/10/21，网站更名为 Y\*\*\*n，框架使用 [Poetize](https://poetize.cn/)，主站点部署于阿里云上。
+- 2023/11/11，域名更为 li\*\*\*.cn，网站取名为 L\*\*\*Y，框架使用 [Halo](https://www.halo.run/)，主题使用过 [Hao](https://www.halo.run/store/apps/app-MgZJX)、[PIX](https://www.halo.run/store/apps/app-TUSTB)，主站点部署于阿里云上。
+- 2022/11/03，域名使用 li\*\*\*.cn，框架使用 [Notion](https://www.notion.com/)，仅使用的是官方云存档，有会员。
 ///
 
 ## :lucide-computer: 战机可查
