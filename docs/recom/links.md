@@ -114,6 +114,9 @@ title: 屌爆了的博客
 
 -   [映屿](https://blog.verdant.ee/)
 
+-   [维燕的数字花园](https://shenwy.com)
+    { title="BioIT 爱好者，沉淀生活，记录点滴。" }
+
 -   [倦意](https://jyblog.com/)
     { title="生命不息 折腾不止" }
 
@@ -152,9 +155,6 @@ title: 屌爆了的博客
 
 -   [1874’s Blog](https://blog.1874.cool)
     { title="有粤语歌就不会有世界末日" }
-
--   [维燕的数字花园](https://shenwy.com)
-    { title="BioIT 爱好者，沉淀生活，记录点滴。" }
 
 -   [Airing](https://ursb.me/)
     { title="一名生活在新加坡的软件工程师，分享技术文章、阅读笔记、旅行摄影与日常生活。" }
