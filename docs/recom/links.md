@@ -58,7 +58,7 @@ title: 屌爆了的博客
 -   **OtherClubs**
 
     [可能吧](https://kenengba.com/){ title="Power by Jason Ng" } |
-    [日志列表RSS阅读器](https://logr.cn/){ title="Power by 全局变量" } |
+    [RSS订阅](https://logr.cn/){ title="Power by 全局变量" } |
     [聚合阅读](https://lilog.cn/is/){ title="Power by Lilog" } |
     [博客汇](https://bkh.jyblog.com/){ title="Power by 倦意" } 
 
