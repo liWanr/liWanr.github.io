@@ -98,7 +98,7 @@ WeAvatar 作为独立的第三方服务提供商，其数据处理活动受自�
 
 ### 6. 邮件服务
 
-本站使用 [Resend](https://resend.com/) 提供邮件发送服务，用于发送新闻简报及评论相关的邮件通知。
+本站使用 [Resend](https://resend.com/) 和 [Brevo](https://www.brevo.com/) 提供 SMTP 邮件发送服务，分别用于新闻简报和评论通知。
 
 当本站通过 Resend 发送邮件时，Resend 可能接收和处理以下信息：
 
@@ -110,11 +110,11 @@ WeAvatar 作为独立的第三方服务提供商，其数据处理活动受自�
 
 上述信息用于发送新闻简报及评论通知、完成邮件投递和排查相关故障。邮件正文可能包含新闻简报内容、文章标题及链接、评论者昵称、评论内容及回复信息，因此评论内容也可能在邮件发送过程中由 Resend 处理。
 
-Resend 作为第三方邮件服务提供商，按照自身隐私政策及数据处理协议处理相关信息。邮件送达后，其接收、存储、转发及删除还可能受到收件人邮箱服务商的隐私政策约束，本站无法直接控制。
+Resend 和 Brevo 均作为第三方邮件服务提供商，按照各自的隐私政策及数据处理协议处理相关信息。邮件送达后，其接收、存储、转发及删除还可能受到收件人邮箱服务商的隐私政策约束，本站无法直接控制。
 
 邮件及投递记录的具体保存期限以 Resend 的服务政策、账户配置及适用的数据处理协议为准。
 
-建议您查看 [Resend 隐私政策](https://resend.com/legal/privacy-policy) 和 [Resend 数据处理协议](https://resend.com/legal/dpa) 以了解他们如何处理您的数据。
+建议您查看 [Resend 隐私政策](https://resend.com/legal/privacy-policy)、[Resend 数据处理协议](https://resend.com/legal/dpa)、[Brevo 隐私政策](https://www.brevo.com/legal/privacypolicy/) 和 [Brevo 数据处理协议](https://www.brevo.com/legal/termsofuse/#appendix-3-data-processing-agreement-dpa) 以了解他们如何处理您的数据。
 
 ### 7. 人机验证
 
