@@ -114,6 +114,9 @@ title: 屌爆了的博客
 
 -   [映屿](https://blog.verdant.ee/)
 
+-   [倦意](https://jyblog.com/)
+    { title="生命不息 折腾不止" }
+
 -   [kn007的个人博客](https://kn007.net/)
     { title="kn007的个人博客，抒发心情，折腾wordpress，偶尔的遐想，音乐骚人，喜欢小动物，爱护自然，西片迷，帮忙折腾" }
 
