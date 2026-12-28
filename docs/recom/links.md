@@ -14,29 +14,6 @@ title: 屌爆了的博客
 .md-typeset .grid.cards.clickable > ul > li a::after { content: ""; position: absolute; inset: 0; }
 </style>
 
-## 视奸
-
-///html | small
-:octicons-light-bulb-16:
-以下是**我关注的博客**，方便时不时来 ~~视奸~~ 欣赏一下，我关注你就好，不必交换。可哪天消失了也请不用难过，不是你的文章不够好，是我太花心了。但如果被冒犯到请[**联系我**](mailto:itsWanr@iCloud.com)，我会尽快删除。
-///
-
-///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
-
--   [**莫比乌斯**](https://mobius.blog/)
-    { title="写作, 一场自我悖驳的旅程" }
-
--   [**碎言**](https://www.suiyan.cc/)
-    { title="几时归去, 作个闲人。对一张琴, 一壶酒, 一溪云。" }
-
--   [**LQQ / 记录所见 思考未完**](https://lqq.ai/)
-    { title="关于设计、技术与长期主义的个人记录。" }
-
--   [**白熊阿丸的小屋**](https://blog.bxaw.name/)
-    { title="在这里可以看到一个真实的我，我会在这里书写我的一切" }
-
-///
-
 ## 群*
 
 ///html | small
@@ -55,22 +32,34 @@ title: 屌爆了的博客
     [我](https://www.blogsclub.org/blog/792.html?inviteCode=6a8532bb)
     
 
--   **OtherClubs**
+-   **Other**
 
-    [可能吧](https://kenengba.com/){ title="Power by Jason Ng" } |
     [RSS订阅](https://logr.cn/){ title="Power by 全局变量" } |
+    [可能吧](https://kenengba.com/){ title="Power by Jason Ng" } |
     [聚合阅读](https://lilog.cn/is/){ title="Power by Lilog" } |
     [博客汇](https://bkh.jyblog.com/){ title="Power by 倦意" } 
 
 ///
 
-## 赛博邻居
+## 视奸
 
 | Blog Name | WebSite | Intro | RSS | Avatar |
 |:-:|:-:|:-:|:-:|:-:|
 | liWanr | https://<!-- -->liwanr.com | Every nobody is Somebody. | [:lucide-rss:](/rss.xml) | ![avatar](/assets/avatar.webp){ width="64" .movie-links } <br> [更多](/about/#图标设计) |
 
 ///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
+
+-   [**莫比乌斯**](https://mobius.blog/)
+    { title="写作, 一场自我悖驳的旅程" }
+
+-   [**碎言**](https://www.suiyan.cc/)
+    { title="几时归去, 作个闲人。对一张琴, 一壶酒, 一溪云。" }
+
+-   [**LQQ / 记录所见 思考未完**](https://lqq.ai/)
+    { title="关于设计、技术与长期主义的个人记录。" }
+
+-   [**白熊阿丸的小屋**](https://blog.bxaw.name/)
+    { title="在这里可以看到一个真实的我，我会在这里书写我的一切" }
 
 -   [DAI X.L.](https://dxlcq.cn/)
     { title="骄骄是骄傲的骄"}
@@ -139,6 +128,9 @@ title: 屌爆了的博客
 
 -   [帧知拙见Framecode](https://framecode.top/)
     { title="独立思考，明辨是非。" }
+
+-   [obaby](https://zhongxiaojie.cn/)
+    { title="爱好广泛的女王 独立APP开发者 AI修理师 爬虫砖家 逆向工程师 人工智能 全栈工程师" }
 
 -   [且听书吟](https://yufan.me)
     { title="诗与梦想的远方" }
