@@ -1,6 +1,7 @@
 ---
-icon: lucide/rss
+icon: lucide/graph-star
 title: 屌爆了的博客
+hide: [toc]
 ---
 
 <style>
@@ -47,7 +48,7 @@ title: 屌爆了的博客
 |:-:|:-:|:-:|:-:|:-:|
 | liWanr | https://<!-- -->liwanr.com | Every nobody is Somebody. | [:lucide-rss:](/rss.xml) | ![avatar](/assets/avatar.webp){ width="64" .movie-links } <br> [更多](/about/#图标设计) |
 
-///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));"]
+///html | div.grid.cards.clickable[style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));"]
 
 -   [**莫比乌斯**](https://mobius.blog/?utm_source=liWanr.com)
     { title="写作, 一场自我悖驳的旅程" }
