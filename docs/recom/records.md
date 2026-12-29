@@ -25,7 +25,7 @@ Links to  [TMDB](https://www.themoviedb.org/)
 <div class="books-table" data-src="/assets/datas/library.json"></div>
 
 <span id="book-count"></span>
-Books · Data from [Z-Library](https://zh.z-library.sk/profile/50809534/8cd19f) <br>
+Books · Data from [Z-Library](https://zh.z-library.sk/profile/50809534/8cd19f)
 
 ///
 
@@ -35,7 +35,7 @@ Books · Data from [Z-Library](https://zh.z-library.sk/profile/50809534/8cd19f) 
 
 <span id="album-count"></span> Albums ·
 Artwork from [Internet Archive](https://archive.org/) ·
-Links to  [MusicBrainz](https://musicbrainz.org/) <br>
+Links to  [MusicBrainz](https://musicbrainz.org/)
 
 ///
 
