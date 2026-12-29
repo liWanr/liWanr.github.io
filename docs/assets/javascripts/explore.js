@@ -110,6 +110,13 @@
     isIntersecting ? c._wait = setTimeout(enter, DWELL, c) : leave(c);
   }), { threshold: .1 });
 
+  // 按 JSON 文件名写入数量：filmTV.json → filmTV-count，album.json → album-count
+  // 页面里同一个 id 出现多次（标签标题和底部说明），所以要全部更新
+  const showCount = (url, total) => {
+    const name = url.split("/").pop().replace(/\.json.*$/, "");
+    document.querySelectorAll(`[id="${name}-count"]`).forEach(n => n.textContent = total);
+  };
+
   // 从 JSON 生成卡片（每个容器只请求一次）
   const setup = box => (box._p ||= (async () => {
     let data;
@@ -118,6 +125,8 @@
     } catch (e) {
       return console.error("explore: 读取 JSON 失败", box.dataset.json, e);
     }
+
+    showCount(box.dataset.json, data.length);
 
     box.replaceChildren(el("ul", null, ...data.map(({ title, sub, img, link, backup }) => {
       const pic = el("img", {
@@ -137,8 +146,6 @@
 
   const init = async () => {
     await Promise.all([...document.querySelectorAll(".explore[data-json]")].map(setup));
-    const n = document.getElementById("album-count");
-    if (n) n.textContent = document.querySelectorAll(".explore li").length;
     still || pumpSoon();
   };
 
