@@ -100,7 +100,7 @@ WeAvatar 作为独立的第三方服务提供商，其数据处理活动受自�
 
 本站使用 [Resend](https://resend.com/) 和 [Brevo](https://www.brevo.com/) 提供 SMTP 邮件发送服务，分别用于新闻简报和评论通知。
 
-当本站通过 Resend 发送邮件时，Resend 可能接收和处理以下信息：
+当本站通过 Resend 和 Brevo 发送邮件时，他们可能接收和处理以下信息：
 
 - 收件人的电子邮箱地址及发件人相关信息
 - 邮件主题及正文内容
