@@ -3,12 +3,6 @@ title: 关于
 hide: [navigation, path]
 ---
 
-///html | style
-.md-nav--lifted {
-    display: none !important;
-}
-///
-
 <link rel="stylesheet" href="/assets/stylesheets/about.css">
 
 ## :lucide-duck: 图标设计
@@ -45,6 +39,8 @@ hide: [navigation, path]
 
 ////
 
+:lucide-lightbulb: 更多：[SVG](/assets/images/about/logo.svg) / [头像 2048×2048 PNG](/assets/images/about/2048×2048.png) / [实验性头像 2048×2048 PNG](/assets/images/about/experimental-2048×2048.png) / 接受邮件定制尺寸及格式
+
 ///tab | **图标结构说明**
 
 - 图标比例采用 $n\times n$ 的正方形，实际图标比例 $S=\frac{5n}{8}$
@@ -78,8 +74,6 @@ hide: [navigation, path]
 - 全尺寸图标无留白，即全尺寸实际比例也为 $n\times n$ 的正方形构图
 
 ///
-
-:lucide-lightbulb: 更多：[SVG](/assets/images/about/logo.svg) / [头像 2048×2048 PNG](/assets/images/about/2048×2048.png) / [实验性头像 2048×2048 PNG](/assets/images/about/experimental-2048×2048.png) / 接受邮件定制尺寸及格式
 
 ## :lucide-ev-charger: 提供动力
 
@@ -119,8 +113,8 @@ hide: [navigation, path]
 - 2025/06/11，使用 [**Nginx**](https://nginx.org/) 部署静态文件目录服务，支持目录浏览、HTTP Basic Authentication 及缓存控制。
 - 2025/02/21，网站更名为 E\*\*\*n，框架使用 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)，主站点部署于家用服务器。
 - 2024/10/21，网站更名为 Y\*\*\*n，框架使用 [Poetize](https://poetize.cn/)，主站点部署于阿里云上。
-- 2023/11/11，域名更为 li\*\*\*.cn，网站取名为 L\*\*\*Y，框架使用 [Halo](https://www.halo.run/)，主题使用过 [Hao](https://www.halo.run/store/apps/app-MgZJX)、[PIX](https://www.halo.run/store/apps/app-TUSTB)，主站点部署于阿里云上。
-- 2022/11/03，域名使用 li\*\*\*.cn，框架使用 [Notion](https://www.notion.com/)，仅使用的是官方云存档，有会员。
+- 2023/11/11，域名更为 l\*\*\*n，网站取名为 L\*\*\*Y，框架使用 [Halo](https://www.halo.run/)，主题使用过 [Hao](https://www.halo.run/store/apps/app-MgZJX)、[PIX](https://www.halo.run/store/apps/app-TUSTB)，主站点部署于阿里云上。
+- 2022/11/03，域名使用 l\*\*\*n，框架使用 [Notion](https://www.notion.com/)，仅使用的是官方云存档，有会员。
 ///
 
 ## :lucide-computer: 战机可查
