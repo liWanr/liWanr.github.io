@@ -1,6 +1,6 @@
 ---
 icon: lucide/hammer
-title: 屌爆了的工具
+title: 屌爆了的项目
 ---
 
 <style>
@@ -17,7 +17,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### NextTrace
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
 
     :lucide-mouse-pointer-click:
     [**GitHub地址**](https://github.com/nxtrace/NTrace-core)
@@ -38,7 +38,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 - ### MyIP
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
 
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/jason5ng32/MyIP)
@@ -58,7 +58,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### gh-proxy
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
 
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/hunshcn/gh-proxy)
@@ -75,7 +75,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### sing-box 一键安装脚本
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/233boy/sing-box) ｜ [**作者教程**](https://233boy.com/sing-box/sing-box-script/)
@@ -100,7 +100,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### Clash Verge Rev
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/clash-verge-rev/clash-verge-rev)
@@ -125,7 +125,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### Clash Meta for Android
     
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/MetaCubeX/ClashMetaForAndroid)
@@ -175,7 +175,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### Mister Download Manager
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
 
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/anefzaoui/misterdownloadmanager)
@@ -201,7 +201,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### LocalSend
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/localsend/localsend)
@@ -223,7 +223,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### Boring Notch
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/TheBoredTeam/boring.notch)
@@ -247,7 +247,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### Songloft
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/songloft-org/songloft)
@@ -293,7 +293,7 @@ hr { height: 0rem; border-radius: 5px; background-color: var(--md-accent-fg-colo
 
 -   ### 我的博客
 
-    [:local-osi:](https://opensource.org/)
+    [:local-osi:](https://opensource.org/){ title="Open Source" }
     
     :lucide-mouse-pointer-click:
     [**GitHub 仓库地址**](https://github.com/bosichong/MyBlogGame)
