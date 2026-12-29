@@ -1,6 +1,6 @@
 ---
 icon: lucide/heart
-title: 观 · 读 · 听
+title: 观·读·听·玩
 subtitle: 每个人都有自己的精神世界
 hide: [toc]
 ---
@@ -10,40 +10,40 @@ hide: [toc]
 <link rel="stylesheet" href="/assets/stylesheets/library.css">
 <script src="/assets/javascripts/library.js" defer></script>
 
-///tab | :lucide-mouth-off: **观 · 影视** | <span id="filmTV-count"></span>
+///tab | :lucide-clapperboard: **观 · 影视** | <span id="filmTV-count"></span>
 
 <div class="explore movie" data-json="/assets/datas/filmTV.json"></div>
 
-<p style="text-align:right;" markdown><small>
-    <span id="filmTV-count"></span> Films&TVShows ·
-    Artwork from [TMDB](https://www.themoviedb.org/) ·
-    Links to  [TMDB](https://www.themoviedb.org/) <br>
-    Inspired by [Ming](https://mingblog.site/records/)
-</small></p>
+<span id="filmTV-count"></span> Films&TVShows ·
+Artwork from [TMDB](https://www.themoviedb.org/) ·
+Links to  [TMDB](https://www.themoviedb.org/)
 
 ///
 
-///tab | :lucide-eye-off: **读 · 书籍** | <span id="book-count"></span>
+///tab | :lucide-library: **读 · 书籍** | <span id="book-count"></span>
 
 <div class="books-table" data-src="/assets/datas/library.json"></div>
 
-<p style="text-align:right;" markdown><small>
-    <span id="book-count"></span>
-    Books · Data from [Z-Library](https://zh.z-library.sk/profile/50809534/8cd19f) <br>
-    Inspired by [Ming](https://mingblog.site/records/)
-</small></p>
+<span id="book-count"></span>
+Books · Data from [Z-Library](https://zh.z-library.sk/profile/50809534/8cd19f) <br>
 
 ///
 
-///tab | :lucide-ear-off: **听 · 音乐** | <span id="album-count"></span>
+///tab | :lucide-headphones: **听 · 音乐** | <span id="album-count"></span>
 
 <div class="explore music" data-json="/assets/datas/album.json"></div>
 
-<p style="text-align:right;" markdown><small>
-    <span id="album-count"></span> Albums ·
-    Artwork from [Internet Archive](https://archive.org/) ·
-    Links to  [MusicBrainz](https://musicbrainz.org/) <br>
-    Inspired by [Ming](https://mingblog.site/records/)
-</small></p>
+<span id="album-count"></span> Albums ·
+Artwork from [Internet Archive](https://archive.org/) ·
+Links to  [MusicBrainz](https://musicbrainz.org/) <br>
+
+///
+
+///tab | :lucide-gamepad-2: **玩 · 游戏** | <span id="steam-count"></span>
+
+<div class="explore movie" data-json="/assets/datas/steam.json"></div>
+
+<span id="steam-count"></span>
+Games · Data &amp; Artwork from [Steam](https://steamcommunity.com/id/liWanr)
 
 ///
