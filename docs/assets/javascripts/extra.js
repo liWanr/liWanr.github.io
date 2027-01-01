@@ -76,7 +76,7 @@
       btn.style.visibility = '';
 
       clearTimeout(hideTimer);
-      
+
       // 停止滚动 1 秒后，开始平滑淡出
       hideTimer = setTimeout(() => {
         btn.style.opacity = '0';
@@ -85,11 +85,29 @@
     }, { passive: true });
   };
 
+  /* 2.3 外链自动追加 utm_source（带 data-no-utm 的跳过） */
+  const appendUtmLinks = () => {
+    document.querySelectorAll('a[href^="http"]').forEach(a => {
+      if (
+        a.origin !== location.origin &&
+        !a.classList.contains('glightbox') &&
+        !a.hasAttribute('data-no-utm')
+      ) {
+        try {
+          const url = new URL(a.href);
+          url.searchParams.set('utm_source', 'liWanr.com');
+          a.href = url.toString();
+        } catch {}
+      }
+    });
+  };
+
   const initAll = () => {
     bar.isConnected || document.body.append(bar);
     updateBar();
     mergeCells();
     initBackToTop();
+    appendUtmLinks();
     document.querySelectorAll('.md-typeset table thead th[align]').forEach(th => th.style.textAlign = th.align);
     onChange();
   };

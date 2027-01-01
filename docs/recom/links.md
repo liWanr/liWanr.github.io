@@ -28,7 +28,7 @@ hide: [toc]
 
     [官网](https://www.blogsclub.org/?inviteCode=6a8532bb) |
     [申请](https://www.blogsclub.org/apply.html?inviteCode=6a8532bb) |
-    [空间穿梭](https://www.blogsclub.org/go) |
+    [空间穿梭](https://www.blogsclub.org/go){ data-no-utm } |
     [广场](https://www.blogsclub.org/members.html?inviteCode=6a8532bb) |
     [我](https://www.blogsclub.org/blog/792.html?inviteCode=6a8532bb)
     
