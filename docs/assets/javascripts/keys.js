@@ -29,7 +29,7 @@
 
         let data = {};
         // 直接写死正确的路径
-        const jsonUrl = '/assets/datas/keys.json'; 
+        const jsonUrl = 'https://hvstekmt1ltwdmwc.public.blob.vercel-storage.com/datas/keys.json'; 
         console.log("正在请求 JSON:", jsonUrl);
 
         fetch(jsonUrl)
