@@ -13,6 +13,8 @@ description: 其实 人生并非虚耗 何来尘埃飞舞
 登高峰一秒
 ///
 
+<!-- more -->
+
 ///html | figcaption[align="center"]
 ![得奖一秒](https://placehold.jp/50/f5f5f5/aaaaaa/600x400.png?text=-%20得獎一秒%20-)
 得奖一秒

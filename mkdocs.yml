@@ -184,7 +184,7 @@ plugins:
         kwds:
           case: lower
       pagination: true
-      pagination_per_page: 20
+      pagination_per_page: 7
   - glightbox:                                # 图片放大功能
       draggable: true                         # 图片可拖动
       touchNavigation: true                   # 触摸触摸导航(滑动)
