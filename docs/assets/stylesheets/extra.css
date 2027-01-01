@@ -6,7 +6,7 @@
   --features: 'tnum' on, 'ss08' on;
 }
 
-.ss09 { font-feature-settings: 'ss09' on; }
+.ss09 { font-feature-settings: 'ss04' off, 'ss09' on !important; }
 
 .md-content__inner.md-typeset p:not([align]):not(figcaption p),
 .md-content__inner.md-typeset ul li:not([align]):not(figcaption p) {
