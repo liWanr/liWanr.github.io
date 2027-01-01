@@ -69,7 +69,7 @@ hide: [toc]
 -   [Ming](https://mingblog.site/?utm_source=liWanr.com)
     { title="记录生活里 值得凝视的瞬间" }
 
--   [UpXuu :lucide-venus:](https://upxuu.com/?utm_source=liWanr.com)
+-   [UpXuu](https://upxuu.com/?utm_source=liWanr.com)
     { title="逐光而上" }
 
 -   [孤鬥](https://d-d.design/?utm_source=liWanr.com)
@@ -133,6 +133,9 @@ hide: [toc]
 
 -   [Airing](https://ursb.me/?utm_source=liWanr.com)
     { title="一名生活在新加坡的软件工程师，分享技术文章、阅读笔记、旅行摄影与日常生活。" }
+
+-   [伏枥之间](https://www.leehenry.top/?utm_source=liWanr.com)
+    { title="何妨吟啸且徐行" }
 
 <!-- -  []()
     { title="" } -->
